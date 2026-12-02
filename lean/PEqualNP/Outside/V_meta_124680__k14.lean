@@ -4505,20 +4505,12 @@ lemma os0 : rs0.all (fs0 6) = true := by decide +kernel
 lemma s0 : SubRefuteFrom 6555225 (inpA 4087) 6 := prove_submatAS cs0 ball_nil os0
 lemma s0_a1603 : SubRefuteFrom 6555225 (inpA 1603) 6 :=
   subRefuteFrom_mono (by decide +kernel) s0
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s1 : SubRefuteFrom 14683704 (inpA 4087) 6 :=
   transportA [(20,23),(19,23),(18,23),(8,11),(7,11),(6,11),(2,5),(1,5),(0,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s0_a1603
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s2 : SubRefuteFrom 26850100800 (inpA 4087) 6 :=
   transportA [(33,34),(32,33),(31,34),(30,33),(29,30),(28,34),(27,33),(26,30),(25,34),(24,33),(23,30),(20,34),(19,33),(17,30),(16,34),(15,33),(14,30),(13,34),(12,33),(11,30),(8,34),(7,33),(5,30),(4,34),(3,33),(2,30),(1,30),(0,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s0_a1603
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s3 : SubRefuteFrom 52626194481 (inpA 4087) 6 :=
   transportA [(34,35),(33,34),(32,35),(31,34),(30,35),(29,30),(28,34),(27,35),(26,30),(25,34),(24,35),(23,30),(21,23),(20,34),(19,35),(17,30),(16,34),(15,35),(14,30),(13,34),(12,35),(11,30),(10,34),(9,35),(8,30),(7,30),(6,30),(5,35),(4,34),(3,35),(0,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s0_a1603
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s4 : SubRefuteFrom 52626197568 (inpA 4087) 6 :=
   transportA [(34,35),(33,34),(32,35),(31,34),(30,35),(29,30),(28,34),(27,35),(26,30),(25,34),(24,35),(23,30),(21,23),(20,34),(19,35),(17,30),(16,34),(15,35),(14,30),(13,34),(12,35),(11,30),(9,11),(8,34),(7,35),(5,30),(4,34),(3,35),(2,30),(1,30),(0,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s0_a1603
 abbrev Ls5 : List (ℕ × ℕ) := []
@@ -4543,8 +4535,6 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os6 : rs6.all (fs6 9) = true := by decide +kernel
 lemma s6 : SubRefuteFrom 61218229881 (inpA 4087) 9 := prove_submatAS cs6 (bc s0 (bc s1 (bc s2 (bc s3 (bc s4 (bc s5 ball_nil)))))) os6
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s7 : SubRefuteFrom 13110450 (inpA 4087) 6 :=
   transportA [(21,23),(19,23),(18,23),(9,11),(7,11),(6,11),(3,5),(1,5),(0,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s0_a1603
 abbrev Ls8 : List (ℕ × ℕ) := []
@@ -4604,8 +4594,6 @@ lemma os12 : rs12.all (fs12 5) = true := by decide +kernel
 lemma s12 : SubRefuteFrom 647495718 INP_ALL 5 := prove_submatAS cs12 ball_nil os12
 lemma s12_a2457 : SubRefuteFrom 647495718 (inpA 2457) 5 :=
   subRefuteFrom_mono (by decide +kernel) s12
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s13 : SubRefuteFrom 851968050 INP_ALL 5 :=
   transportA [(27,28),(26,28),(21,22),(20,22),(3,4),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s12_a2457
 abbrev Ls14 : List (ℕ × ℕ) := []
@@ -4660,12 +4648,8 @@ lemma s11_a4087 : SubRefuteFrom 851971200 (inpA 4087) 5 :=
 lemma s16 : SubRefuteFrom 920128950 (inpA 4087) 9 := prove_submatAS cs16 (bc s7 (bc s8 (bc s9 (bc s10 (bc s11_a4087 (bc s12_a4087 (bc s13_a4087 (bc s14_a4087 (bc s15_a4087 ball_nil))))))))) os16
 lemma s8_a3331 : SubRefuteFrom 13634868 (inpA 3331) 6 :=
   subRefuteFrom_mono (by decide +kernel) s8
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s17 : SubRefuteFrom 838864050 (inpA 2047) 6 :=
   transportA [(28,29),(27,28),(26,29),(25,28),(24,25),(23,29),(22,28),(21,25),(20,25),(11,25),(7,8),(5,28),(2,10),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s8_a3331
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s18 : SubRefuteFrom 839065650 (inpA 2047) 6 :=
   transportA [(28,29),(27,28),(26,29),(24,28),(23,29),(22,25),(21,28),(20,28),(17,28),(16,28),(15,16),(14,28),(12,16),(11,28),(10,13),(9,16),(8,16),(5,25),(4,13),(2,13),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s8_a3331
 abbrev Ls19 : List (ℕ × ℕ) := []
@@ -4692,8 +4676,6 @@ lemma os20 : rs20.all (fs20 8) = true := by decide +kernel
 lemma s19_a2047 : SubRefuteFrom 839068800 (inpA 2047) 5 :=
   subRefuteFrom_mono (by decide +kernel) s19
 lemma s20 : SubRefuteFrom 839068850 (inpA 2047) 8 := prove_submatAS cs20 (bc s17 (bc s18 (bc s19_a2047 ball_nil))) os20
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s117 : SubRefuteFrom 637689894 (inpA 4079) 6 :=
   transportA [(28,29),(27,29),(26,29),(24,26),(23,29),(22,25),(21,26),(20,26),(16,17),(15,17),(14,17),(12,14),(11,17),(10,13),(9,14),(8,14),(3,4),(1,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s8_a3331
 abbrev Ls128 : List (ℕ × ℕ) := [(637689894,7)]
@@ -4709,12 +4691,8 @@ lemma os128 : rs128.all (fs128 7) = true := by decide +kernel
 lemma s128 : SubRefuteFrom 771940398 (inpA 4079) 7 := prove_submatAS cs128 (bc s117 ball_nil) os128
 lemma s128_a2949 : SubRefuteFrom 771940398 (inpA 2949) 7 :=
   subRefuteFrom_mono (by decide +kernel) s128
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s21 : SubRefuteFrom 54525955250 (inpA 2047) 7 :=
   transportA [(34,35),(33,34),(32,35),(31,34),(30,31),(27,35),(26,34),(25,28),(24,31),(23,25),(22,31),(21,25),(20,31),(19,25),(18,31),(17,25),(16,31),(15,31),(14,34),(13,14),(12,14),(11,13),(10,12),(7,34),(6,34),(5,28),(4,10),(3,34),(2,10),(1,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s128_a2949
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s22 : SubRefuteFrom 54526156850 (inpA 2047) 7 :=
   transportA [(34,35),(33,34),(32,35),(31,34),(30,31),(28,34),(27,35),(26,28),(24,31),(23,34),(22,31),(21,34),(20,31),(19,34),(18,31),(17,28),(16,31),(15,34),(14,16),(12,31),(11,31),(10,31),(9,31),(8,31),(7,31),(6,31),(5,25),(4,13),(3,31),(2,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s128_a2949
 abbrev Ls23 : List (ℕ × ℕ) := []
@@ -4730,12 +4708,8 @@ lemma os23 : rs23.all (fs23 4) = true := by decide +kernel
 lemma s23 : SubRefuteFrom 53687299200 INP_ALL 4 := prove_submatAS cs23 ball_nil os23
 lemma s23_a3238 : SubRefuteFrom 53687299200 (inpA 3238) 4 :=
   subRefuteFrom_mono (by decide +kernel) s23
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s24 : SubRefuteFrom 54525955200 INP_ALL 4 :=
   transportA [(31,35),(27,29),(26,28),(25,28),(24,29),(23,25),(22,28),(21,29),(20,25),(19,28),(18,29),(17,25),(16,28),(15,29),(14,29),(13,29),(7,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s25 : SubRefuteFrom 54526156800 INP_ALL 4 :=
   transportA [(34,35),(31,35),(28,29),(27,28),(26,29),(25,29),(24,28),(23,25),(22,29),(21,28),(20,25),(19,29),(18,28),(17,28),(16,25),(15,16),(14,29),(13,29),(12,17),(11,16),(10,13),(9,17),(8,17),(7,17)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 abbrev Ls26 : List (ℕ × ℕ) := [(839068800,6),(53687299200,5),(54525955200,5),(54526156800,5)]
@@ -4775,8 +4749,6 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os28 : rs28.all (fs28 10) = true := by decide +kernel
 lemma s28 : SubRefuteFrom 63250345658 (inpA 2047) 10 := prove_submatAS cs28 (bc s27 ball_nil) os28
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s29 : SubRefuteFrom 5506389 (inpA 4031) 6 :=
   transportA [(21,23),(19,21),(18,19),(11,20),(9,11),(7,9),(6,7),(5,22),(3,5),(2,10),(1,3),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s8_a3331
 abbrev Ls30 : List (ℕ × ℕ) := []
@@ -4792,8 +4764,6 @@ lemma os30 : rs30.all (fs30 5) = true := by decide +kernel
 lemma s30 : SubRefuteFrom 357826581 (inpA 4031) 5 := prove_submatAS cs30 ball_nil os30
 lemma s9_a1426 : SubRefuteFrom 374867328 (inpA 1426) 5 :=
   subRefuteFrom_mono (by decide +kernel) s9
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s31 : SubRefuteFrom 357827904 (inpA 4031) 5 :=
   transportA [(24,25),(20,24),(18,19),(8,28),(7,22),(6,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s9_a1426
 abbrev Ls32 : List (ℕ × ℕ) := [(5506389,7),(357826581,6),(357827904,6)]
@@ -4809,8 +4779,6 @@ lemma os32 : rs32.all (fs32 7) = true := by decide +kernel
 lemma s32 : SubRefuteFrom 357827925 (inpA 4031) 7 := prove_submatAS cs32 (bc s29 (bc s30 (bc s31 ball_nil))) os32
 lemma s32_a1307 : SubRefuteFrom 357827925 (inpA 1307) 7 :=
   subRefuteFrom_mono (by decide +kernel) s32
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s120 : SubRefuteFrom 654471207 (inpA 4079) 7 :=
   transportA [(28,29),(26,29),(25,26),(23,26),(22,26),(19,20),(18,29),(17,19),(16,18),(15,16),(14,15),(13,14),(12,13),(11,14),(10,13),(9,14),(8,14),(6,26),(5,6),(3,4),(2,13),(1,3),(0,25)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s32_a1307
 abbrev Ls33 : List (ℕ × ℕ) := []
@@ -4837,8 +4805,6 @@ lemma os34 : rs34.all (fs34 6) = true := by decide +kernel
 lemma s34 : SubRefuteFrom 486541149 (inpA 4031) 6 := prove_submatAS cs34 (bc s33 ball_nil) os34
 lemma s34_a1811 : SubRefuteFrom 486541149 (inpA 1811) 6 :=
   subRefuteFrom_mono (by decide +kernel) s34
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s122 : SubRefuteFrom 119304199 (inpA 4079) 6 :=
   transportA [(27,28),(26,28),(25,28),(24,26),(23,27),(22,23),(21,22),(20,21),(19,24),(18,24),(17,18),(16,24),(15,18),(14,25),(13,19),(12,19),(11,24),(10,18),(9,25),(8,12),(7,19),(6,24),(5,19),(4,19),(2,13),(1,3),(0,25)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s34_a1811
 abbrev Ls35 : List (ℕ × ℕ) := []
@@ -4854,30 +4820,20 @@ lemma os35 : rs35.all (fs35 5) = true := by decide +kernel
 lemma s35 : SubRefuteFrom 3408717 (inpA 4031) 5 := prove_submatAS cs35 ball_nil os35
 lemma s35_a779 : SubRefuteFrom 3408717 (inpA 779) 5 :=
   subRefuteFrom_mono (by decide +kernel) s35
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s123 : SubRefuteFrom 647651328 (inpA 4079) 5 :=
   transportA [(28,29),(27,29),(24,29),(23,25),(22,26),(21,23),(20,26),(19,26),(18,29),(17,19),(16,25),(15,20),(13,19),(12,26),(11,13),(10,25),(9,20),(8,14),(7,19),(6,26),(5,13),(4,25),(3,19),(2,13),(1,25),(0,25)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35_a779
 lemma s30_a1305 : SubRefuteFrom 357826581 (inpA 1305) 5 :=
   subRefuteFrom_mono (by decide +kernel) s30
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s118 : SubRefuteFrom 587345955 (inpA 4079) 5 :=
   transportA [(28,29),(25,26),(22,29),(21,22),(20,29),(19,21),(18,29),(17,20),(16,19),(15,18),(14,16),(13,15),(12,14),(5,13),(4,13),(1,2),(0,25)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s30_a1305
 lemma s10_a1411 : SubRefuteFrom 5768598 (inpA 1411) 5 :=
   subRefuteFrom_mono (by decide +kernel) s10
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s124 : SubRefuteFrom 596377635 (inpA 4079) 5 :=
   transportA [(28,29),(27,29),(26,29),(25,29),(23,29),(22,25),(21,23),(20,24),(19,29),(18,19),(17,18),(16,23),(15,19),(14,18),(13,23),(12,19),(11,18),(10,23),(9,19),(8,18),(7,19),(5,19),(4,19),(2,18),(1,23),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s10_a1411
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s125 : SubRefuteFrom 596520960 (inpA 4079) 5 :=
   transportA [(28,29),(27,29),(26,29),(25,29),(22,25),(21,29),(20,24),(19,29),(18,23),(17,18),(16,17),(15,19),(14,23),(13,17),(12,23),(11,18),(10,13),(9,19),(8,12),(7,17),(6,23),(5,18),(4,19),(3,23),(2,18),(1,23)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s10_a1411
 lemma s11_a3226 : SubRefuteFrom 851971200 (inpA 3226) 5 :=
   subRefuteFrom_mono (by decide +kernel) s11
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s126 : SubRefuteFrom 630456357 INP_ALL 5 :=
   transportA [(27,28),(26,27),(24,25),(21,22),(20,21),(18,19),(10,11),(9,11),(8,10),(7,9),(6,9),(5,8),(4,7),(3,6),(2,4),(1,3),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
 abbrev Ls127 : List (ℕ × ℕ) := [(654471207,8),(637689894,7),(119304199,7),(647651328,6),(587345955,6),(596377635,6),(596520960,6),(630456357,6),(647495718,6)]
@@ -4904,32 +4860,20 @@ lemma s126_a4079 : SubRefuteFrom 630456357 (inpA 4079) 5 :=
 lemma s127 : SubRefuteFrom 664694823 (inpA 4079) 9 := prove_submatAS cs127 (bc s120 (bc s117 (bc s122 (bc s123 (bc s118 (bc s124 (bc s125 (bc s126_a4079 (bc s12_a4079 ball_nil))))))))) os127
 lemma s127_a2509 : SubRefuteFrom 664694823 (inpA 2509) 9 :=
   subRefuteFrom_mono (by decide +kernel) s127
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s40 : SubRefuteFrom 494143325 (inpA 4031) 9 :=
   transportA [(28,29),(27,28),(25,28),(22,23),(21,22),(20,26),(19,22),(18,27),(17,20),(16,17),(15,16),(14,26),(13,14),(12,26),(11,15),(10,14),(9,13),(8,12),(7,11),(6,7),(5,22),(4,5),(3,4),(2,10),(1,4),(0,28)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s127_a2509
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s52 : SubRefuteFrom 24702186944 (inpA 4031) 9 :=
   transportA [(33,34),(32,34),(31,34),(30,31),(29,32),(28,30),(27,34),(26,31),(25,30),(24,34),(23,31),(22,23),(19,31),(18,32),(17,20),(16,17),(14,34),(13,32),(12,14),(10,22),(9,22),(8,34),(7,16),(6,10),(5,22),(4,34),(3,16),(2,10),(1,34),(0,16)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s127_a2509
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s53 : SubRefuteFrom 834928689 (inpA 3071) 6 :=
   transportA [(28,29),(27,28),(26,29),(25,28),(21,29),(20,28),(19,24),(18,24),(17,29),(16,18),(15,24),(14,29),(13,18),(12,24),(11,29),(10,18),(9,24),(8,24),(4,23),(2,29),(1,2),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s8_a3331
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s54 : SubRefuteFrom 834931776 (inpA 3071) 6 :=
   transportA [(28,29),(27,28),(26,29),(25,28),(21,29),(20,28),(19,24),(18,23),(17,29),(16,24),(15,23),(14,29),(13,24),(12,23),(11,29),(10,18),(9,11),(8,24),(7,23),(6,29),(5,11),(4,23),(3,29),(2,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s8_a3331
 lemma s5_a3139 : SubRefuteFrom 12848241 (inpA 3139) 4 :=
   subRefuteFrom_mono (by decide +kernel) s5
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s55 : SubRefuteFrom 12848241 (inpA 3071) 4 :=
   transportA [(10,23),(5,6),(4,18)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s5_a3139
 lemma s14_a3354 : SubRefuteFrom 886050048 (inpA 3354) 4 :=
   subRefuteFrom_mono (by decide +kernel) s14
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s56 : SubRefuteFrom 822086769 INP_ALL 4 :=
   transportA [(25,26),(24,25),(23,24),(21,23),(20,22),(19,22),(18,21),(17,20),(16,19),(15,18),(14,17),(13,16),(12,15),(11,28),(10,29),(9,14),(8,24),(7,13),(6,12),(5,9),(4,8),(3,7),(2,3),(1,2),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
 abbrev Ls57 : List (ℕ × ℕ) := [(834928689,7),(834931776,7),(12848241,5),(822086769,5)]
@@ -4945,12 +4889,8 @@ lemma os57 : rs57.all (fs57 7) = true := by decide +kernel
 lemma s56_a3071 : SubRefuteFrom 822086769 (inpA 3071) 4 :=
   subRefuteFrom_mono (by decide +kernel) s56
 lemma s57 : SubRefuteFrom 834931825 (inpA 3071) 7 := prove_submatAS cs57 (bc s53 (bc s54 (bc s55 (bc s56_a3071 ball_nil)))) os57
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s58 : SubRefuteFrom 13634868 INP_ALL 5 :=
   transportA [(27,29),(26,28),(25,27),(24,27),(23,25),(22,26),(21,26),(20,25),(19,24),(18,24),(17,21),(16,19),(15,18),(14,17),(13,16),(12,15),(11,22),(10,23),(9,14),(8,13),(7,20),(6,12),(5,9),(4,7),(3,6),(2,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s59 : SubRefuteFrom 872418612 INP_ALL 5 :=
   transportA [(25,26),(23,26),(21,23),(20,22),(19,21),(18,21),(17,20),(16,19),(15,18),(14,17),(13,16),(12,15),(11,28),(10,29),(9,14),(8,13),(7,26),(6,12),(5,9),(4,7),(3,6),(2,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
 abbrev Ls60 : List (ℕ × ℕ) := [(13634868,6),(872418612,6),(886050048,5),(886046772,4)]
@@ -4964,16 +4904,10 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os60 : rs60.all (fs60 6) = true := by decide +kernel
 lemma s60 : SubRefuteFrom 886050100 INP_ALL 6 := prove_submatAS cs60 (bc s58 (bc s59 (bc s14 (bc s15 ball_nil)))) os60
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s61 : SubRefuteFrom 357827904 (inpA 3071) 5 :=
   transportA [(24,25),(20,28),(18,19),(10,18),(8,24),(6,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s9_a1426
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s62 : SubRefuteFrom 5506389 INP_ALL 5 :=
   transportA [(27,29),(26,28),(25,26),(24,27),(22,25),(21,26),(20,25),(19,22),(18,24),(17,23),(16,21),(15,19),(14,17),(13,16),(12,15),(11,22),(10,18),(9,14),(8,13),(7,20),(6,12),(5,11),(4,9),(3,7),(2,5),(1,3),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s63 : SubRefuteFrom 357826581 INP_ALL 4 :=
   transportA [(27,29),(26,28),(25,27),(24,25),(23,24),(22,26),(21,23),(20,26),(19,21),(18,19),(10,18),(9,11),(8,24),(7,10),(6,9),(5,8),(4,7),(3,6),(2,5),(1,3),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
 abbrev Ls64 : List (ℕ × ℕ) := [(834931825,8),(834928689,7),(834931776,7),(886050100,7),(357827904,6),(5506389,6),(13634868,6),(872418612,6),(12848241,5),(357826581,5),(822086769,5),(886050048,5),(886046772,4)]
@@ -5008,20 +4942,12 @@ lemma s62_a3071 : SubRefuteFrom 5506389 (inpA 3071) 5 :=
 lemma s60_a3071 : SubRefuteFrom 886050100 (inpA 3071) 6 :=
   subRefuteFrom_mono (by decide +kernel) s60
 lemma s64 : SubRefuteFrom 903089525 (inpA 3071) 9 := prove_submatAS cs64 (bc s57 (bc s53 (bc s54 (bc s60_a3071 (bc s61 (bc s62_a3071 (bc s58_a3071 (bc s59_a3071 (bc s55 (bc s63_a3071 (bc s56_a3071 (bc s14_a3071 (bc s15_a3071 ball_nil))))))))))))) os64
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s65 : SubRefuteFrom 52626194481 (inpA 3071) 6 :=
   transportA [(33,35),(32,34),(31,35),(29,34),(28,35),(27,30),(26,34),(25,35),(24,30),(23,35),(21,34),(20,23),(19,30),(18,23),(17,35),(16,18),(15,30),(14,35),(13,18),(12,30),(11,35),(10,18),(9,30),(8,35),(7,35),(6,35),(5,35),(4,23),(3,35),(0,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s0_a1603
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s66 : SubRefuteFrom 52626197568 (inpA 3071) 6 :=
   transportA [(33,35),(32,34),(31,35),(30,35),(29,34),(28,30),(27,35),(26,34),(25,30),(24,35),(23,30),(21,34),(20,23),(19,35),(17,30),(16,23),(15,35),(14,30),(13,23),(12,35),(10,18),(9,30),(8,23),(7,35),(5,11),(4,23),(3,35),(2,11),(1,11),(0,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s0_a1603
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s220 : SubRefuteFrom 14913024 INP_ALL 5 :=
   transportA [(27,29),(26,28),(24,27),(23,26),(21,26),(20,25),(19,23),(18,24),(17,20),(16,19),(15,18),(9,11),(8,11),(7,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s221 : SubRefuteFrom 60129775104 INP_ALL 4 :=
   transportA [(32,33),(31,33),(14,15),(13,15),(8,9),(7,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 abbrev Ls68 : List (ℕ × ℕ) := []
@@ -5037,8 +4963,6 @@ lemma os68 : rs68.all (fs68 3) = true := by decide +kernel
 lemma s68 : SubRefuteFrom 55834578228 INP_ALL 3 := prove_submatAS cs68 ball_nil os68
 lemma s68_a3363 : SubRefuteFrom 55834578228 (inpA 3363) 3 :=
   subRefuteFrom_mono (by decide +kernel) s68
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s222 : SubRefuteFrom 60144451584 INP_ALL 3 :=
   transportA [(34,35),(33,35),(32,35),(22,23),(21,23),(20,22),(19,21),(18,23),(17,22),(16,22),(15,22),(14,17),(13,21),(12,23),(11,16),(10,15),(9,22),(8,17),(7,21),(6,23),(5,22),(4,21),(3,23),(2,23)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
 abbrev Ls223 : List (ℕ × ℕ) := [(14913024,6),(60129775104,5),(60144451584,4)]
@@ -5054,16 +4978,10 @@ lemma os223 : rs223.all (fs223 6) = true := by decide +kernel
 lemma s223 : SubRefuteFrom 60144455168 INP_ALL 6 := prove_submatAS cs223 (bc s220 (bc s221 (bc s222 ball_nil))) os223
 lemma s223_a3630 : SubRefuteFrom 60144455168 (inpA 3630) 6 :=
   subRefuteFrom_mono (by decide +kernel) s223
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s69 : SubRefuteFrom 55848209716 INP_ALL 6 :=
   transportA [(34,35),(33,34),(32,33),(20,21),(16,20),(15,23),(14,17),(13,16),(12,15),(11,20),(10,23),(9,22),(8,14),(7,13),(6,12),(5,9),(4,7),(3,6),(2,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s71 : SubRefuteFrom 56706993460 INP_ALL 6 :=
   transportA [(34,35),(33,34),(32,33),(27,29),(26,29),(25,28),(24,26),(23,29),(22,28),(21,26),(16,26),(15,29),(14,17),(13,16),(12,15),(11,26),(10,29),(9,28),(8,14),(7,13),(6,12),(5,9),(4,7),(3,6),(2,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s72 : SubRefuteFrom 22554084672 INP_ALL 5 :=
   transportA [(33,34),(31,34),(29,32),(28,34),(27,30),(26,30),(25,30),(23,34),(22,30),(21,23),(20,21),(19,32),(18,19),(11,22),(10,18),(9,11),(8,9),(7,20),(6,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
 abbrev Ls73 : List (ℕ × ℕ) := [(903089525,10),(52626194481,7),(52626197568,7),(55848209716,7),(56706993460,7),(22554084672,6)]
@@ -5083,16 +5001,10 @@ lemma s71_a3071 : SubRefuteFrom 56706993460 (inpA 3071) 6 :=
 lemma s69_a3071 : SubRefuteFrom 55848209716 (inpA 3071) 6 :=
   subRefuteFrom_mono (by decide +kernel) s69
 lemma s73 : SubRefuteFrom 57811406197 (inpA 3071) 10 := prove_submatAS cs73 (bc s64 (bc s65 (bc s66 (bc s69_a3071 (bc s71_a3071 (bc s72_a3071 ball_nil)))))) os73
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s76 : SubRefuteFrom 835129393 (inpA 3071) 7 :=
   transportA [(28,29),(27,28),(26,28),(22,23),(21,22),(20,22),(18,23),(17,29),(16,24),(15,29),(14,24),(13,29),(12,28),(11,24),(10,29),(9,28),(8,24),(7,28),(6,28),(5,18),(4,23),(3,18),(2,18),(0,22)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s32_a1307
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s79 : SubRefuteFrom 835132480 (inpA 3071) 7 :=
   transportA [(27,29),(26,29),(24,28),(23,28),(22,29),(21,28),(20,28),(18,29),(17,24),(16,23),(15,24),(14,23),(13,24),(12,22),(11,18),(10,29),(9,23),(8,24),(7,22),(6,28),(5,18),(4,23),(3,22),(2,18),(1,22),(0,22)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s32_a1307
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s80 : SubRefuteFrom 5592384 (inpA 3071) 5 :=
   transportA [(27,28),(25,27),(24,27),(23,26),(21,25),(20,21),(19,24),(18,24),(17,23),(16,21),(15,19),(14,17),(13,15),(12,13),(10,18),(8,12),(6,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s9_a1426
 abbrev Ls81 : List (ℕ × ℕ) := [(5592384,6),(357827904,6),(5506389,6),(357826581,5)]
@@ -5106,28 +5018,16 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os81 : rs81.all (fs81 7) = true := by decide +kernel
 lemma s81 : SubRefuteFrom 357913941 (inpA 3071) 7 := prove_submatAS cs81 (bc s80 (bc s61 (bc s62_a3071 (bc s63_a3071 ball_nil)))) os81
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s74 : SubRefuteFrom 13045809 (inpA 3071) 5 :=
   transportA [(27,28),(25,27),(24,26),(23,26),(22,23),(21,25),(20,22),(19,24),(18,23),(17,21),(16,20),(15,19),(14,15),(13,14),(12,13),(5,18),(4,23),(3,18),(2,18),(0,22)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s30_a1305
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s82 : SubRefuteFrom 13847808 (inpA 3071) 5 :=
   transportA [(27,28),(26,27),(24,27),(23,26),(21,25),(20,23),(19,23),(18,24),(17,21),(16,19),(15,18),(14,15),(10,23),(9,11),(8,17),(7,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s9_a1426
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s75 : SubRefuteFrom 822284337 (inpA 3071) 5 :=
   transportA [(28,29),(27,28),(26,28),(25,29),(24,25),(22,28),(21,22),(19,20),(18,21),(17,20),(16,19),(15,18),(14,15),(13,14),(12,13),(10,29),(9,10),(8,17),(7,8),(6,9),(5,8),(4,7),(3,6),(2,3),(1,2),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s9_a1426
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s83 : SubRefuteFrom 872631552 (inpA 3071) 5 :=
   transportA [(27,29),(26,28),(25,29),(22,28),(21,22),(20,29),(19,29),(18,21),(17,20),(16,19),(15,18),(14,15),(10,29),(9,11),(8,17),(7,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s9_a1426
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s84 : SubRefuteFrom 5591061 INP_ALL 4 :=
   transportA [(27,29),(25,28),(24,27),(23,25),(22,23),(21,26),(20,23),(19,25),(18,24),(17,23),(16,21),(15,19),(14,17),(13,15),(12,13),(10,18),(9,11),(8,12),(7,10),(6,9),(5,8),(4,7),(3,6),(2,5),(1,3),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s85 : SubRefuteFrom 13844532 INP_ALL 4 :=
   transportA [(28,29),(27,29),(26,28),(25,28),(24,27),(23,26),(22,24),(21,26),(20,24),(19,25),(18,24),(17,21),(16,19),(15,18),(14,15),(11,17),(10,23),(9,11),(8,17),(7,10),(6,9),(5,8),(4,7),(3,6),(2,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
 abbrev Ls86 : List (ℕ × ℕ) := [(903089525,10),(835129393,8),(835132480,8),(357913941,8),(5592384,6),(13045809,6),(13847808,6),(822284337,6),(872631552,6),(5591061,5),(13844532,5)]
@@ -5158,16 +5058,10 @@ lemma os87 : rs87.all (fs87 11) = true := by decide +kernel
 lemma s87 : SubRefuteFrom 57811623285 (inpA 3071) 11 := prove_submatAS cs87 (bc s73 (bc s86 ball_nil)) os87
 lemma s16_a3475 : SubRefuteFrom 920128950 (inpA 3475) 9 :=
   subRefuteFrom_mono (by decide +kernel) s16
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s96 : SubRefuteFrom 869010675 (inpA 4094) 9 :=
   transportA [(24,26),(18,20),(11,28),(10,29),(8,24),(7,25),(6,8),(5,22),(4,23),(2,18),(1,19),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s16_a3475
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s92 : SubRefuteFrom 838864050 INP_ALL 5 :=
   transportA [(21,23),(20,22),(19,21),(18,21),(17,20),(16,19),(15,18),(14,17),(13,16),(12,15),(11,28),(10,29),(9,14),(8,13),(7,25),(6,12),(5,9),(4,8),(3,6),(2,3),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s94 : SubRefuteFrom 13110450 INP_ALL 5 :=
   transportA [(28,29),(27,28),(26,27),(25,27),(24,27),(22,26),(21,25),(20,22),(18,24),(17,21),(16,20),(15,18),(14,17),(13,16),(12,15),(11,14),(10,13),(9,12),(8,9),(7,8),(5,22),(4,23),(3,23),(2,23),(1,19)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s12_a2457
 abbrev Ls97 : List (ℕ × ℕ) := [(838864050,6),(851971200,6),(13110450,6),(851968050,6)]
@@ -5181,12 +5075,8 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os97 : rs97.all (fs97 7) = true := by decide +kernel
 lemma s97 : SubRefuteFrom 851971250 INP_ALL 7 := prove_submatAS cs97 (bc s92 (bc s11 (bc s94 (bc s13 ball_nil)))) os97
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s98 : SubRefuteFrom 14683704 INP_ALL 5 :=
   transportA [(28,29),(27,28),(25,27),(24,27),(22,26),(21,25),(20,22),(19,21),(18,24),(17,20),(16,19),(15,18),(14,17),(13,16),(12,15),(11,14),(10,13),(9,12),(5,22),(4,23),(3,21),(2,23),(1,21)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s12_a2457
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s99 : SubRefuteFrom 939527736 INP_ALL 5 :=
   transportA [(27,29),(26,28),(25,29),(23,29),(22,23),(21,22),(20,28),(19,27),(18,21),(17,20),(16,19),(15,18),(14,17),(13,16),(12,15),(11,14),(10,13),(9,12),(5,28),(4,29),(3,27),(2,29),(1,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s12_a2457
 abbrev Ls100 : List (ℕ × ℕ) := []
@@ -5211,12 +5101,8 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os101 : rs101.all (fs101 6) = true := by decide +kernel
 lemma s101 : SubRefuteFrom 954207800 INP_ALL 6 := prove_submatAS cs101 (bc s98 (bc s99 (bc s100 ball_nil))) os101
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s105 : SubRefuteFrom 443025050 INP_ALL 6 :=
   transportA [(34,35),(32,35),(31,34),(30,33),(29,32),(28,31),(27,30),(26,29),(25,26),(20,23),(19,20),(17,25),(16,28),(15,27),(14,17),(13,16),(12,15),(11,13),(8,14),(7,13),(6,12),(5,11),(4,8),(3,6),(2,5),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s102 : SubRefuteFrom 443025024 INP_ALL 5 :=
   transportA [(27,29),(21,23),(9,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
 abbrev Ls106 : List (ℕ × ℕ) := [(851971250,8),(954207800,7),(443025050,7),(443025024,6),(14683704,6),(939527736,6)]
@@ -5230,12 +5116,8 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os106 : rs106.all (fs106 8) = true := by decide +kernel
 lemma s106 : SubRefuteFrom 988286650 INP_ALL 8 := prove_submatAS cs106 (bc s97 (bc s101 (bc s105 (bc s102 (bc s98 (bc s99 ball_nil)))))) os106
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s107 : SubRefuteFrom 971243577 (inpA 4094) 7 :=
   transportA [(28,29),(27,28),(26,29),(25,27),(24,25),(23,29),(22,27),(21,28),(20,29),(19,27),(18,24),(17,28),(16,29),(15,27),(14,24),(13,29),(5,22),(4,18),(3,21),(2,18),(1,23),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s128_a2949
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s89 : SubRefuteFrom 851968050 (inpA 4094) 6 :=
   transportA [(28,29),(27,28),(26,29),(25,29),(24,28),(23,28),(22,25),(21,22),(20,29),(19,25),(18,23),(17,28),(16,29),(15,25),(14,28),(13,29),(12,25),(11,28),(10,29),(9,25),(8,28),(7,28),(6,28),(5,19),(4,23),(3,19),(1,22),(0,22)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s0_a1603
 abbrev Ls131 : List (ℕ × ℕ) := [(596377635,6)]
@@ -5251,12 +5133,8 @@ lemma os131 : rs131.all (fs131 6) = true := by decide +kernel
 lemma s131 : SubRefuteFrom 732692523 (inpA 4079) 6 := prove_submatAS cs131 (bc s124 ball_nil) os131
 lemma s131_a2761 : SubRefuteFrom 732692523 (inpA 2761) 6 :=
   subRefuteFrom_mono (by decide +kernel) s131
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s108 : SubRefuteFrom 732692523 (inpA 4094) 6 :=
   transportA [(19,23),(5,25),(3,27),(1,29),(0,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s131_a2761
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s39 : SubRefuteFrom 6555225 INP_ALL 5 :=
   transportA [(28,29),(27,28),(25,27),(24,27),(23,26),(22,26),(21,25),(20,21),(19,24),(18,24),(17,23),(16,20),(15,19),(14,17),(13,16),(12,15),(11,14),(10,13),(9,12),(8,11),(7,8),(6,7),(5,22),(4,5),(3,18),(2,18),(1,21),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s12_a2457
 abbrev Ls109 : List (ℕ × ℕ) := [(869010675,10),(988286650,9),(971243577,8),(851968050,7),(732692523,7),(443025050,7),(6555225,6),(939527736,6)]
@@ -5280,12 +5158,8 @@ lemma s106_a4094 : SubRefuteFrom 988286650 (inpA 4094) 8 :=
 lemma s109 : SubRefuteFrom 1005326075 (inpA 4094) 10 := prove_submatAS cs109 (bc s96 (bc s106_a4094 (bc s107 (bc s89 (bc s108 (bc s105_a4094 (bc s39_a4094 (bc s99_a4094 ball_nil)))))))) os109
 lemma s64_a2395 : SubRefuteFrom 903089525 (inpA 2395) 9 :=
   subRefuteFrom_mono (by decide +kernel) s64
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s116 : SubRefuteFrom 903089525 (inpA 4094) 9 :=
   transportA [(18,29),(11,20),(6,26),(5,22),(2,10),(0,28)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s64_a2395
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s129 : SubRefuteFrom 221511693 INP_ALL 4 :=
   transportA [(33,35),(32,34),(30,33),(29,32),(28,31),(27,30),(26,29),(25,28),(24,25),(21,26),(20,26),(19,20),(17,26),(16,20),(15,18),(14,18),(13,18),(11,24),(10,18),(9,11),(8,10),(6,9),(5,8),(4,7),(3,6),(2,5),(1,4),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 abbrev Ls130 : List (ℕ × ℕ) := [(119304199,7),(221511693,5)]
@@ -5301,12 +5175,8 @@ lemma os130 : rs130.all (fs130 7) = true := by decide +kernel
 lemma s129_a4079 : SubRefuteFrom 221511693 (inpA 4079) 4 :=
   subRefuteFrom_mono (by decide +kernel) s129
 lemma s130 : SubRefuteFrom 255651855 (inpA 4079) 7 := prove_submatAS cs130 (bc s122 (bc s129_a4079 ball_nil)) os130
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s132 : SubRefuteFrom 732868608 (inpA 4079) 6 :=
   transportA [(16,17),(14,17),(13,17),(12,13),(11,15),(10,12),(9,17),(8,13),(7,15),(6,12),(5,17),(4,13),(3,15),(2,12),(1,13),(0,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s131_a2761
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s134 : SubRefuteFrom 766771245 INP_ALL 6 :=
   transportA [(33,35),(32,35),(31,34),(30,33),(29,32),(28,31),(27,30),(26,28),(23,29),(22,24),(21,23),(20,24),(19,24),(17,24),(16,18),(15,18),(14,15),(13,14),(12,13),(11,26),(9,20),(8,12),(7,11),(6,10),(5,9),(4,8),(3,7),(2,6),(1,4),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
 abbrev Ls135 : List (ℕ × ℕ) := [(221511693,5)]
@@ -5335,18 +5205,12 @@ lemma s135_a4079 : SubRefuteFrom 255590415 (inpA 4079) 5 :=
 lemma s134_a4079 : SubRefuteFrom 766771245 (inpA 4079) 6 :=
   subRefuteFrom_mono (by decide +kernel) s134
 lemma s136 : SubRefuteFrom 801042479 (inpA 4079) 10 := prove_submatAS cs136 (bc s127 (bc s128 (bc s130 (bc s131 (bc s132 (bc s134_a4079 (bc s135_a4079 ball_nil))))))) os136
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s147 : SubRefuteFrom 664694823 (inpA 3839) 9 :=
   transportA [(20,25),(14,24),(13,18),(2,29),(1,23),(0,17)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s127_a2509
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s142 : SubRefuteFrom 664694784 (inpA 3839) 6 :=
   transportA [(28,29),(27,29),(25,27),(24,26),(22,23),(21,23),(19,23),(18,20),(16,19),(15,18),(13,20),(12,19),(11,23),(10,13),(9,17),(8,12),(7,18),(6,14),(5,20),(4,19),(3,23),(2,18),(1,20),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s34_a1811
 lemma s33_a1555 : SubRefuteFrom 419432025 (inpA 1555) 4 :=
   subRefuteFrom_mono (by decide +kernel) s33
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s141 : SubRefuteFrom 647651328 (inpA 3839) 4 :=
   transportA [(28,29),(27,29),(26,27),(25,26),(24,26),(22,23),(21,23),(20,23),(19,20),(18,19),(17,20),(16,23),(15,17),(14,19),(13,23),(12,14),(11,20),(10,13),(9,17),(8,19),(7,23),(6,14),(5,20),(4,19),(3,23),(2,20),(1,20),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s33_a1555
 abbrev Ls148 : List (ℕ × ℕ) := []
@@ -5362,8 +5226,6 @@ lemma os148 : rs148.all (fs148 3) = true := by decide +kernel
 lemma s148 : SubRefuteFrom 238608384 (inpA 3839) 3 := prove_submatAS cs148 ball_nil os148
 lemma s148_a668 : SubRefuteFrom 238608384 (inpA 668) 3 :=
   subRefuteFrom_mono (by decide +kernel) s148
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s149 : SubRefuteFrom 749912064 (inpA 3839) 3 :=
   transportA [(28,29),(25,29),(23,29),(22,29),(21,27),(20,26),(19,29),(17,23),(16,23),(15,21),(14,20),(13,23)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s148_a668
 abbrev Ls150 : List (ℕ × ℕ) := [(647651328,5),(238608384,4),(749912064,4)]
@@ -5390,8 +5252,6 @@ lemma os151 : rs151.all (fs151 5) = true := by decide +kernel
 lemma s151 : SubRefuteFrom 255651840 (inpA 3839) 5 := prove_submatAS cs151 (bc s148 ball_nil) os151
 lemma s151_a732 : SubRefuteFrom 255651840 (inpA 732) 5 :=
   subRefuteFrom_mono (by decide +kernel) s151
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s152 : SubRefuteFrom 766955520 (inpA 3839) 5 :=
   transportA [(28,29),(25,29),(22,23),(19,23),(17,29),(16,29),(15,27),(14,26),(13,29),(12,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s151_a732
 abbrev Ls153 : List (ℕ × ℕ) := [(664694784,7),(783998976,7),(255651840,6),(766955520,6),(238608384,4),(749912064,4)]
@@ -5451,8 +5311,6 @@ lemma os157 : rs157.all (fs157 4) = true := by decide +kernel
 lemma s157 : SubRefuteFrom 119304640 (inpA 3839) 4 := prove_submatAS cs157 ball_nil os157
 lemma s157_a222 : SubRefuteFrom 119304640 (inpA 222) 4 :=
   subRefuteFrom_mono (by decide +kernel) s157
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s158 : SubRefuteFrom 630610240 (inpA 3839) 4 :=
   transportA [(28,29),(27,29),(25,29),(22,23),(21,23),(19,23),(17,29),(16,29),(15,29),(14,26),(13,29),(12,24),(10,11),(9,11),(7,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s157_a222
 abbrev Ls159 : List (ℕ × ℕ) := [(664694784,7),(647653760,6),(119304640,5),(630610240,5)]
@@ -5479,8 +5337,6 @@ lemma os160 : rs160.all (fs160 6) = true := by decide +kernel
 lemma s160 : SubRefuteFrom 255652800 (inpA 3839) 6 := prove_submatAS cs160 (bc s151 ball_nil) os160
 lemma s160_a734 : SubRefuteFrom 255652800 (inpA 734) 6 :=
   subRefuteFrom_mono (by decide +kernel) s160
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s161 : SubRefuteFrom 766958400 (inpA 3839) 6 :=
   transportA [(28,29),(25,29),(22,23),(19,23),(17,29),(16,29),(15,27),(14,26),(13,29),(12,24),(10,11),(7,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s160_a734
 abbrev Ls162 : List (ℕ × ℕ) := [(801042432,9),(784001920,8),(664697280,8),(255652800,7),(766958400,7),(771943296,6),(119304640,5),(630610240,5)]
@@ -5494,16 +5350,10 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os162 : rs162.all (fs162 9) = true := by decide +kernel
 lemma s162 : SubRefuteFrom 801045440 (inpA 3839) 9 := prove_submatAS cs162 (bc s153 (bc s156 (bc s159 (bc s160 (bc s161 (bc s155 (bc s157 (bc s158 ball_nil)))))))) os162
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s165 : SubRefuteFrom 630458725 (inpA 3839) 7 :=
   transportA [(28,29),(22,23),(11,29),(10,29),(8,24),(6,26),(5,23),(4,23),(2,18),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s32_a1307
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s146 : SubRefuteFrom 637689894 INP_ALL 5 :=
   transportA [(28,29),(27,28),(26,27),(25,26),(23,25),(22,29),(21,23),(20,22),(19,26),(18,21),(17,20),(16,19),(15,18),(14,16),(13,15),(11,25),(10,29),(9,11),(8,10),(7,26),(6,9),(5,8),(4,7),(3,6),(2,4),(1,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s166 : SubRefuteFrom 637536678 INP_ALL 4 :=
   transportA [(28,29),(27,28),(26,29),(25,27),(22,25),(21,23),(20,22),(19,22),(18,21),(17,20),(16,19),(15,18),(14,17),(13,16),(12,15),(11,29),(10,29),(9,14),(8,11),(7,13),(6,12),(5,10),(4,9),(3,6),(2,4),(1,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
 abbrev Ls167 : List (ℕ × ℕ) := [(637689894,6),(637536678,5)]
@@ -5528,16 +5378,10 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os168 : rs168.all (fs168 7) = true := by decide +kernel
 lemma s168 : SubRefuteFrom 647653798 INP_ALL 7 := prove_submatAS cs168 (bc s167 (bc s12 ball_nil)) os168
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s169 : SubRefuteFrom 1835463 (inpA 3839) 5 :=
   transportA [(19,21),(7,9),(6,8),(3,19),(2,18),(1,3),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35_a779
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s143 : SubRefuteFrom 119275527 (inpA 3839) 5 :=
   transportA [(25,26),(24,25),(23,24),(22,26),(21,25),(19,25),(17,24),(16,26),(15,25),(14,24),(13,26),(12,25),(11,24),(10,26),(9,25),(8,24),(7,26),(6,26),(3,19),(2,18),(1,3),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35_a779
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s144 : SubRefuteFrom 1863687 (inpA 3839) 5 :=
   transportA [(21,22),(20,21),(19,21),(18,21),(14,19),(13,18),(12,19),(11,12),(10,18),(9,19),(8,12),(7,19),(4,19),(3,4),(2,13),(0,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s10_a1411
 abbrev Ls170 : List (ℕ × ℕ) := [(1835463,6),(119275527,6),(1863687,6),(119304640,5)]
@@ -5551,16 +5395,10 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os170 : rs170.all (fs170 7) = true := by decide +kernel
 lemma s170 : SubRefuteFrom 119304647 (inpA 3839) 7 := prove_submatAS cs170 (bc s169 (bc s143 (bc s144 (bc s157 ball_nil)))) os170
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s171 : SubRefuteFrom 11537196 (inpA 3839) 5 :=
   transportA [(22,23),(19,23),(18,23),(10,11),(8,11),(7,8),(6,8),(5,20),(4,20),(3,21),(2,23),(1,20),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35_a779
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s172 : SubRefuteFrom 3408717 (inpA 3839) 5 :=
   transportA [(6,8),(3,21),(2,18),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35_a779
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s173 : SubRefuteFrom 738200364 (inpA 3839) 5 :=
   transportA [(28,29),(25,29),(24,27),(23,26),(22,29),(21,27),(20,26),(19,29),(18,29),(10,11),(8,11),(7,8),(6,8),(5,26),(4,26),(3,27),(2,29),(1,26),(0,26)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35_a779
 abbrev Ls174 : List (ℕ × ℕ) := [(664694823,10),(801045440,10),(630458725,8),(647653798,8),(784001920,8),(119304647,8),(11537196,6),(3408717,6),(738200364,6),(255652800,7)]
@@ -5576,24 +5414,14 @@ lemma os174 : rs174.all (fs174 11) = true := by decide +kernel
 lemma s168_a3839 : SubRefuteFrom 647653798 (inpA 3839) 7 :=
   subRefuteFrom_mono (by decide +kernel) s168
 lemma s174 : SubRefuteFrom 801045487 (inpA 3839) 11 := prove_submatAS cs174 (bc s147 (bc s162 (bc s165 (bc s168_a3839 (bc s156 (bc s170 (bc s171 (bc s172 (bc s173 (bc s160 ball_nil)))))))))) os174
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s175 : SubRefuteFrom 7635468288 (inpA 3839) 5 :=
   transportA [(31,32),(30,31),(29,30),(28,32),(27,31),(26,32),(25,30),(24,25),(23,24),(22,26),(21,31),(20,30),(19,26),(18,32),(17,18),(16,20),(15,25),(14,24),(13,19),(12,26),(11,18),(10,20),(9,25),(8,24),(7,19),(6,26),(5,18),(4,20),(3,19),(2,18),(1,20),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35_a779
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s176 : SubRefuteFrom 39738298368 (inpA 3839) 5 :=
   transportA [(34,35),(33,35),(31,35),(29,32),(28,35),(27,30),(26,32),(25,35),(24,30),(23,30),(22,32),(21,35),(20,30),(19,23),(18,32),(17,18),(16,20),(15,17),(13,23),(12,14),(11,18),(10,20),(9,17),(8,12),(7,23),(6,14),(5,18),(4,20),(3,23),(2,18),(1,20),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35_a779
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s177 : SubRefuteFrom 7518056448 (inpA 3839) 5 :=
   transportA [(30,32),(29,30),(28,31),(27,32),(26,30),(25,31),(24,32),(23,30),(22,31),(21,32),(20,31),(19,32),(18,19),(17,30),(16,18),(15,19),(14,31),(13,30),(12,31),(11,13),(10,18),(9,19),(8,12),(7,30),(6,31),(5,13),(4,19),(3,31),(2,13),(1,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s10_a1411
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s178 : SubRefuteFrom 40358903808 (inpA 3839) 5 :=
   transportA [(34,35),(33,35),(32,35),(31,32),(30,35),(28,30),(27,32),(26,29),(25,35),(23,24),(22,26),(21,30),(20,26),(19,32),(18,35),(17,29),(16,18),(15,23),(14,24),(13,30),(12,35),(11,29),(10,18),(9,23),(8,24),(7,30),(6,35),(5,29),(4,23),(3,35),(2,29),(1,35)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s10_a1411
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s179 : SubRefuteFrom 41439879168 INP_ALL 4 :=
   transportA [(34,35),(33,34),(32,33),(31,35),(28,29),(27,29),(26,29),(25,29),(24,26),(23,25),(22,29),(21,26),(20,25),(19,29),(18,26),(17,26),(16,25),(15,29),(14,29),(13,29),(12,17),(11,14),(10,13),(9,17),(8,17),(7,17)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 abbrev Ls180 : List (ℕ × ℕ) := [(664694784,7),(7635468288,6),(39738298368,6),(7518056448,6),(40358903808,6),(647651328,5),(41439879168,5)]
@@ -5609,8 +5437,6 @@ lemma os180 : rs180.all (fs180 8) = true := by decide +kernel
 lemma s179_a3839 : SubRefuteFrom 41439879168 (inpA 3839) 4 :=
   subRefuteFrom_mono (by decide +kernel) s179
 lemma s180 : SubRefuteFrom 42540625920 (inpA 3839) 8 := prove_submatAS cs180 (bc s142 (bc s175 (bc s176 (bc s177 (bc s178 (bc s141 (bc s179_a3839 ball_nil))))))) os180
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s181 : SubRefuteFrom 39738146853 (inpA 3839) 6 :=
   transportA [(34,35),(33,35),(32,35),(31,32),(29,35),(28,32),(27,30),(26,35),(25,32),(24,30),(22,35),(21,32),(20,35),(19,30),(18,35),(17,23),(16,18),(15,30),(14,23),(13,18),(12,30),(11,23),(10,18),(9,30),(8,23),(7,23),(6,23),(5,23),(4,23),(3,35),(2,3),(0,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s0_a1603
 abbrev Ls182 : List (ℕ × ℕ) := [(647495718,6)]
@@ -5626,12 +5452,8 @@ lemma os182 : rs182.all (fs182 6) = true := by decide +kernel
 lemma s12_a3839 : SubRefuteFrom 647495718 (inpA 3839) 5 :=
   subRefuteFrom_mono (by decide +kernel) s12
 lemma s182 : SubRefuteFrom 41449685030 (inpA 3839) 6 := prove_submatAS cs182 (bc s12_a3839 ball_nil) os182
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s183 : SubRefuteFrom 40812306470 (inpA 3839) 6 :=
   transportA [(34,35),(33,35),(32,35),(31,35),(30,32),(29,31),(28,35),(27,32),(26,35),(25,35),(24,35),(22,24),(21,31),(20,22),(18,35),(17,21),(16,18),(15,16),(14,15),(13,35),(12,35),(11,35),(10,35),(9,35),(8,35),(7,35),(6,35),(4,35),(3,35),(2,17),(1,23),(0,17)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s131_a2761
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s185 : SubRefuteFrom 41439879206 INP_ALL 6 :=
   transportA [(34,35),(32,34),(31,33),(28,29),(27,29),(26,29),(25,26),(24,25),(23,29),(22,26),(21,25),(16,17),(14,16),(13,15),(11,26),(10,29),(9,25),(8,11),(7,10),(6,9),(5,8),(4,7),(3,6),(2,4),(1,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
 abbrev Ls186 : List (ℕ × ℕ) := [(664694823,10),(42540625920,9),(39738146853,7),(41449685030,7),(40812306470,7),(41439879206,7),(7518056448,6),(40358903808,6)]
@@ -5649,16 +5471,10 @@ lemma s185_a3839 : SubRefuteFrom 41439879206 (inpA 3839) 6 :=
 lemma s186 : SubRefuteFrom 42540625959 (inpA 3839) 10 := prove_submatAS cs186 (bc s147 (bc s180 (bc s181 (bc s182 (bc s183 (bc s185_a3839 (bc s177 (bc s178 ball_nil)))))))) os186
 lemma s167_a2455 : SubRefuteFrom 637692326 (inpA 2455) 6 :=
   subRefuteFrom_mono (by decide +kernel) s167
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s188 : SubRefuteFrom 630607909 INP_ALL 6 :=
   transportA [(24,25),(23,26),(22,26),(21,26),(20,24),(19,26),(18,29),(17,26),(16,24),(15,17),(14,24),(13,29),(12,17),(11,14),(10,12),(9,17),(8,12),(7,17),(5,20),(2,18),(1,23),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s189 : SubRefuteFrom 3461133 INP_ALL 4 :=
   transportA [(34,35),(33,35),(32,34),(30,33),(29,32),(28,31),(27,30),(26,29),(25,28),(24,27),(23,26),(22,25),(21,24),(20,23),(19,22),(18,19),(17,20),(16,20),(15,17),(14,16),(13,18),(12,13),(11,12),(10,18),(9,11),(8,10),(6,9),(5,8),(4,7),(3,6),(2,5),(1,4),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s190 : SubRefuteFrom 738377772 INP_ALL 4 :=
   transportA [(33,35),(32,34),(31,33),(30,33),(29,32),(28,31),(27,30),(26,28),(16,26),(15,16),(14,29),(13,29),(11,14),(10,26),(9,11),(8,10),(7,26),(6,9),(5,8),(4,7),(3,6),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 abbrev Ls191 : List (ℕ × ℕ) := [(630607909,7),(766771245,7),(3461133,5),(738377772,5)]
@@ -5672,8 +5488,6 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os191 : rs191.all (fs191 7) = true := by decide +kernel
 lemma s191 : SubRefuteFrom 766955565 INP_ALL 7 := prove_submatAS cs191 (bc s188 (bc s134 (bc s189 (bc s190 ball_nil)))) os191
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s192 : SubRefuteFrom 39738146853 INP_ALL 5 :=
   transportA [(34,35),(33,35),(32,35),(31,32),(29,35),(28,32),(27,30),(26,32),(25,30),(23,32),(20,30),(19,35),(18,19),(5,20),(2,18),(1,23),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s12_a2457
 abbrev Ls193 : List (ℕ × ℕ) := [(39738146853,6)]
@@ -5687,20 +5501,12 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os193 : rs193.all (fs193 6) = true := by decide +kernel
 lemma s193 : SubRefuteFrom 39738298405 INP_ALL 6 := prove_submatAS cs193 (bc s192 ball_nil) os193
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s194 : SubRefuteFrom 11714604 INP_ALL 4 :=
   transportA [(33,35),(32,34),(31,33),(30,33),(29,32),(28,31),(27,30),(26,29),(25,28),(24,27),(23,26),(22,25),(21,24),(20,22),(16,20),(15,16),(14,23),(13,23),(11,14),(10,20),(9,11),(8,10),(7,20),(6,9),(5,8),(4,7),(3,6),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s195 : SubRefuteFrom 13962104832 INP_ALL 4 :=
   transportA [(33,35),(32,34),(31,33),(30,31),(21,32),(20,32),(19,20),(18,32),(17,18),(16,20),(15,30),(14,18),(13,32),(12,30),(11,12),(10,18),(9,30),(8,30),(7,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s196 : SubRefuteFrom 44034330624 INP_ALL 3 :=
   transportA [(34,35),(33,34),(31,32),(30,31),(23,30),(22,30),(21,35),(20,30),(19,35),(18,33),(17,35),(16,30),(15,30),(14,17),(13,33),(12,35),(11,12),(10,15),(9,30),(8,17),(7,33),(6,35),(5,30),(4,33),(3,35),(2,35)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s197 : SubRefuteFrom 47244820524 INP_ALL 3 :=
   transportA [(33,34),(16,17),(15,17),(14,17),(13,15),(12,14),(11,17),(10,15),(9,14),(8,14),(3,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
 abbrev Ls198 : List (ℕ × ℕ) := [(39738298405,7),(39738146853,6),(11714604,5),(13962104832,5),(44034330624,4),(47244820524,4)]
@@ -5714,16 +5520,10 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os198 : rs198.all (fs198 7) = true := by decide +kernel
 lemma s198 : SubRefuteFrom 48330362925 INP_ALL 7 := prove_submatAS cs198 (bc s193 (bc s192 (bc s194 (bc s195 (bc s196 (bc s197 ball_nil)))))) os198
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s200 : SubRefuteFrom 771940398 INP_ALL 6 :=
   transportA [(33,34),(32,35),(31,34),(30,33),(29,32),(28,31),(27,30),(26,28),(24,25),(23,25),(22,25),(21,26),(20,22),(19,21),(18,20),(17,19),(16,26),(15,29),(14,19),(13,18),(12,16),(11,17),(10,29),(8,12),(7,11),(6,10),(5,9),(4,8),(3,7),(2,6),(1,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s201 : SubRefuteFrom 187432971 INP_ALL 3 :=
   transportA [(34,35),(33,35),(32,33),(31,34),(30,33),(29,32),(28,31),(27,30),(26,29),(25,28),(24,26),(21,24),(20,24),(19,27),(18,25),(17,24),(16,27),(15,25),(14,24),(13,27),(12,25),(11,24),(10,27),(9,25),(8,25),(4,5),(3,5),(2,4),(1,4),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s202 : SubRefuteFrom 238551054 INP_ALL 3 :=
   transportA [(33,35),(32,34),(31,34),(30,33),(29,32),(28,31),(27,30),(26,29),(25,28),(21,25),(20,26),(19,27),(18,25),(17,26),(16,27),(15,25),(14,26),(13,27),(12,25),(11,26),(10,27),(9,25),(8,25),(5,20),(4,21),(3,5),(2,19),(1,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
 abbrev Ls203 : List (ℕ × ℕ) := [(221511693,5),(187432971,4),(238551054,4)]
@@ -5745,24 +5545,14 @@ lemma s129_a3583 : SubRefuteFrom 221511693 (inpA 3583) 4 :=
 lemma s203 : SubRefuteFrom 255590415 (inpA 3583) 6 := prove_submatAS cs203 (bc s129_a3583 (bc s201_a3583 (bc s202_a3583 ball_nil))) os203
 lemma s203_a473 : SubRefuteFrom 255590415 (inpA 473) 6 :=
   subRefuteFrom_mono (by decide +kernel) s203
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s207 : SubRefuteFrom 16361717760 (inpA 3583) 6 :=
   transportA [(31,33),(30,32),(29,31),(28,30),(24,26),(23,33),(22,32),(21,33),(20,30),(19,31),(18,32),(17,19),(16,20),(15,21),(14,18),(13,19),(12,20),(11,21),(10,18),(9,19),(8,20),(7,21),(6,18),(5,19),(4,20),(3,21),(2,18),(1,19),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s203_a473
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s209 : SubRefuteFrom 48330362880 (inpA 3583) 6 :=
   transportA [(34,35),(33,35),(31,33),(29,35),(28,32),(27,33),(26,30),(25,35),(24,32),(23,35),(22,35),(21,33),(20,30),(19,35),(18,32),(17,23),(16,23),(15,21),(14,18),(13,23),(12,20),(11,21),(10,18),(9,23),(8,20),(7,21),(6,18),(5,23),(4,20),(3,21),(2,18),(1,23),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s203_a473
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s210 : SubRefuteFrom 15267323904 INP_ALL 3 :=
   transportA [(34,35),(33,35),(32,34),(31,34),(25,27),(24,25),(23,26),(22,27),(21,25),(20,26),(19,27),(18,25),(17,26),(16,27),(15,25),(14,25),(13,15),(12,13),(11,26),(10,27),(9,14),(8,25),(7,15),(6,13),(5,14),(4,15),(3,13),(2,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s211 : SubRefuteFrom 187478016 INP_ALL 3 :=
   transportA [(34,35),(33,35),(32,33),(31,34),(30,33),(29,32),(28,31),(27,30),(26,29),(25,28),(24,26),(21,24),(20,24),(19,27),(18,25),(17,24),(16,27),(14,25),(13,15),(12,13),(11,24),(10,27),(9,12),(8,25),(7,15),(6,13),(5,12),(4,15),(3,13),(2,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s199 : SubRefuteFrom 234938382 INP_ALL 3 :=
   transportA [(33,35),(32,34),(31,34),(30,33),(29,32),(28,31),(27,30),(26,29),(25,28),(15,25),(14,26),(13,27),(12,25),(11,26),(10,27),(9,25),(8,25),(5,14),(4,15),(3,5),(2,13),(1,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
 abbrev Ls212 : List (ℕ × ℕ) := [(766955565,8),(48330362925,8),(766771245,7),(771940398,7),(255590415,7),(16361717760,7),(48330362880,7),(15267323904,4),(3461133,5),(738377772,5),(187478016,4),(234938382,4)]
@@ -5801,8 +5591,6 @@ lemma s198_a3583 : SubRefuteFrom 48330362925 (inpA 3583) 7 :=
 lemma s191_a3583 : SubRefuteFrom 766955565 (inpA 3583) 7 :=
   subRefuteFrom_mono (by decide +kernel) s191
 lemma s212 : SubRefuteFrom 51266908207 (inpA 3583) 10 := prove_submatAS cs212 (bc s191_a3583 (bc s198_a3583 (bc s134_a3583 (bc s200_a3583 (bc s203 (bc s207 (bc s209 (bc s210_a3583 (bc s189_a3583 (bc s190_a3583 (bc s211_a3583 (bc s199_a3583 ball_nil)))))))))))) os212
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s204 : SubRefuteFrom 14180155392 INP_ALL 4 :=
   transportA [(33,35),(32,34),(31,33),(30,31),(27,30),(25,30),(24,32),(23,26),(22,30),(21,24),(20,30),(19,32),(18,30),(17,26),(16,20),(15,24),(14,18),(13,32),(12,30),(11,24),(10,18),(9,30),(8,30),(7,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 abbrev Ls213 : List (ℕ × ℕ) := [(14180155392,5)]
@@ -5831,14 +5619,10 @@ lemma s213_a3583 : SubRefuteFrom 14180156224 (inpA 3583) 5 :=
 lemma s214 : SubRefuteFrom 16361718720 (inpA 3583) 7 := prove_submatAS cs214 (bc s207 (bc s213_a3583 ball_nil)) os214
 lemma s214_a506 : SubRefuteFrom 16361718720 (inpA 506) 7 :=
   subRefuteFrom_mono (by decide +kernel) s214
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s216 : SubRefuteFrom 48330365760 (inpA 3583) 7 :=
   transportA [(34,35),(31,35),(26,27),(23,27),(22,26),(19,23),(17,25),(16,24),(15,22),(14,19),(13,16),(12,13),(10,11),(7,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s214_a506
 lemma s213_a890 : SubRefuteFrom 14180156224 (inpA 890) 5 :=
   subRefuteFrom_mono (by decide +kernel) s213
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s217 : SubRefuteFrom 738380588 INP_ALL 5 :=
   transportA [(31,33),(30,31),(29,32),(28,31),(27,30),(26,28),(25,30),(23,28),(22,25),(21,22),(20,24),(19,24),(17,23),(16,22),(15,21),(14,20),(13,19),(12,18),(11,16),(10,13),(8,11),(7,12),(6,8),(5,10),(4,7),(3,6),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
 abbrev Ls218 : List (ℕ × ℕ) := [(637692326,7),(771940398,7),(738380588,6)]
@@ -5865,16 +5649,10 @@ lemma os219 : rs219.all (fs219 11) = true := by decide +kernel
 lemma s218_a3583 : SubRefuteFrom 771943342 (inpA 3583) 7 :=
   subRefuteFrom_mono (by decide +kernel) s218
 lemma s219 : SubRefuteFrom 51266911215 (inpA 3583) 11 := prove_submatAS cs219 (bc s212 (bc s214 (bc s216 (bc s218_a3583 ball_nil)))) os219
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s362 : SubRefuteFrom 460062747 (inpA 3583) 6 :=
   transportA [(26,28),(20,22),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s203_a473
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s38 : SubRefuteFrom 425985600 INP_ALL 5 :=
   transportA [(27,29),(24,25),(21,23),(18,19),(9,11),(6,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s253 : SubRefuteFrom 425984025 INP_ALL 4 :=
   transportA [(33,35),(32,34),(31,32),(30,33),(29,32),(28,31),(27,30),(26,29),(25,26),(24,25),(22,28),(21,22),(20,28),(19,22),(17,28),(16,22),(15,18),(14,18),(13,18),(11,24),(10,18),(9,11),(8,10),(7,8),(6,9),(5,8),(4,7),(3,6),(2,5),(1,2),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 abbrev Ls368 : List (ℕ × ℕ) := [(443025050,7),(460062747,7),(425985600,6),(6555225,6),(425984025,5),(187432971,4)]
@@ -5898,20 +5676,12 @@ lemma s105_a3583 : SubRefuteFrom 443025050 (inpA 3583) 6 :=
 lemma s368 : SubRefuteFrom 460064475 (inpA 3583) 8 := prove_submatAS cs368 (bc s105_a3583 (bc s362 (bc s38_a3583 (bc s39_a3583 (bc s253_a3583 (bc s201_a3583 ball_nil)))))) os368
 lemma s368_a1243 : SubRefuteFrom 460064475 (inpA 1243) 8 :=
   subRefuteFrom_mono (by decide +kernel) s368
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s228 : SubRefuteFrom 61218463296 (inpA 3583) 8 :=
   transportA [(32,35),(31,34),(30,34),(29,33),(28,35),(27,30),(26,34),(25,33),(24,34),(20,23),(19,23),(17,33),(16,35),(15,30),(14,33),(13,35),(12,34),(11,33),(8,30),(7,11),(5,35),(4,34),(3,33),(2,30),(1,35),(0,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s368_a1243
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s226 : SubRefuteFrom 6657600 INP_ALL 5 :=
   transportA [(27,29),(26,28),(25,26),(24,27),(23,26),(21,26),(20,25),(19,24),(18,24),(17,23),(16,20),(15,19),(14,17),(13,14),(12,13),(9,11),(6,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s227 : SubRefuteFrom 26850100800 INP_ALL 5 :=
   transportA [(32,34),(31,33),(30,33),(29,34),(28,30),(27,33),(26,30),(25,33),(23,34),(22,23),(21,30),(20,30),(19,33),(18,19),(10,22),(9,18),(8,22),(7,18),(6,21),(5,22),(4,18),(3,21),(2,18),(1,21)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s12_a2457
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s229 : SubRefuteFrom 469878528 INP_ALL 4 :=
   transportA [(27,29),(21,23),(19,22),(18,21),(17,20),(16,19),(15,18),(14,17),(9,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
 abbrev Ls230 : List (ℕ × ℕ) := [(6657600,6),(425985600,6),(26850100800,6),(14180155392,5),(469878528,5)]
@@ -5933,12 +5703,8 @@ lemma s227_a3583 : SubRefuteFrom 26850100800 (inpA 3583) 5 :=
 lemma s226_a3583 : SubRefuteFrom 6657600 (inpA 3583) 5 :=
   subRefuteFrom_mono (by decide +kernel) s226
 lemma s230 : SubRefuteFrom 31632774976 (inpA 3583) 8 := prove_submatAS cs230 (bc s226_a3583 (bc s38_a3583 (bc s227_a3583 (bc s204_a3583 (bc s229_a3583 ball_nil))))) os230
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s232 : SubRefuteFrom 494143296 INP_ALL 6 :=
   transportA [(28,29),(27,28),(26,28),(25,26),(23,24),(22,26),(21,26),(20,26),(19,24),(17,21),(16,20),(15,26),(14,24),(13,18),(12,20),(11,26),(10,27),(9,27),(8,26),(7,20),(6,21),(5,9),(4,27),(3,21),(2,27),(1,21)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s235 : SubRefuteFrom 61069299200 INP_ALL 6 :=
   transportA [(26,29),(25,28),(24,27),(23,29),(22,28),(21,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
 abbrev Ls236 : List (ℕ × ℕ) := [(61218463296,9),(31632774976,9),(494143296,7),(61069299200,7),(48330362880,7)]
@@ -5958,38 +5724,24 @@ lemma s232_a3583 : SubRefuteFrom 494143296 (inpA 3583) 6 :=
 lemma s236 : SubRefuteFrom 66537905984 (inpA 3583) 10 := prove_submatAS cs236 (bc s228 (bc s230 (bc s232_a3583 (bc s235_a3583 (bc s209 ball_nil))))) os236
 lemma s236_a3454 : SubRefuteFrom 66537905984 (inpA 3454) 10 :=
   subRefuteFrom_mono (by decide +kernel) s236
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s248 : SubRefuteFrom 33814345664 (inpA 3583) 10 :=
   transportA [(31,35),(25,29),(19,23),(17,25),(16,28),(15,27),(14,26),(13,17),(12,24),(7,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s236_a3454
 lemma s193_a2413 : SubRefuteFrom 39738298405 (inpA 2413) 6 :=
   subRefuteFrom_mono (by decide +kernel) s193
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s249 : SubRefuteFrom 956305017 INP_ALL 6 :=
   transportA [(34,35),(33,34),(32,33),(31,33),(30,31),(29,32),(28,31),(27,30),(24,28),(23,28),(20,28),(19,20),(17,19),(16,19),(15,18),(14,24),(13,17),(12,13),(11,16),(10,15),(9,14),(8,13),(7,12),(6,8),(4,7),(3,29),(2,29),(0,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193_a2413
 lemma s60_a3355 : SubRefuteFrom 886050100 (inpA 3355) 6 :=
   subRefuteFrom_mono (by decide +kernel) s60
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s252 : SubRefuteFrom 834931825 INP_ALL 6 :=
   transportA [(25,26),(24,25),(19,20),(18,19),(11,28),(10,29),(8,24),(7,8),(6,7),(5,22),(4,23),(2,18),(1,2),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s60_a3355
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s254 : SubRefuteFrom 971243577 INP_ALL 6 :=
   transportA [(33,35),(32,35),(31,34),(30,33),(29,32),(28,31),(27,30),(23,29),(21,23),(20,24),(19,24),(17,24),(16,18),(15,18),(14,15),(13,14),(12,13),(11,28),(10,12),(9,22),(8,12),(7,11),(6,10),(5,9),(4,8),(3,7),(2,6),(1,2),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s251 : SubRefuteFrom 834931776 INP_ALL 5 :=
   transportA [(24,25),(18,19),(6,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
 lemma s15_a3353 : SubRefuteFrom 886046772 (inpA 3353) 3 :=
   subRefuteFrom_mono (by decide +kernel) s15
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s95 : SubRefuteFrom 12848241 INP_ALL 3 :=
   transportA [(27,29),(26,28),(25,28),(24,27),(21,26),(20,24),(19,25),(18,24),(17,21),(16,20),(15,19),(14,17),(13,16),(12,15),(11,14),(10,13),(9,12),(8,9),(7,8),(6,7),(5,22),(4,23),(2,18),(1,2),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s15_a3353
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s133 : SubRefuteFrom 698613801 INP_ALL 3 :=
   transportA [(34,35),(33,35),(31,34),(30,33),(29,32),(28,31),(27,30),(26,28),(25,26),(24,25),(23,29),(22,29),(21,27),(20,29),(19,27),(18,24),(17,29),(16,27),(15,24),(14,29),(13,27),(12,24),(11,29),(10,27),(9,24),(8,24),(5,24),(4,27),(3,4),(2,29),(1,2),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
 abbrev Ls255 : List (ℕ × ℕ) := [(956305017,7),(834931825,7),(954207800,7),(971243577,7),(425985600,6),(834931776,6),(6555225,6),(14683704,6),(939527736,6),(822086769,5),(12848241,4),(954207744,4),(698613801,4)]
@@ -6005,32 +5757,18 @@ lemma os255 : rs255.all (fs255 8) = true := by decide +kernel
 lemma s255 : SubRefuteFrom 971247225 INP_ALL 8 := prove_submatAS cs255 (bc s249 (bc s252 (bc s101 (bc s254 (bc s38 (bc s251 (bc s39 (bc s98 (bc s99 (bc s56 (bc s95 (bc s100 (bc s133 ball_nil))))))))))))) os255
 lemma s191_a2909 : SubRefuteFrom 766955565 (inpA 2909) 7 :=
   subRefuteFrom_mono (by decide +kernel) s191
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s260 : SubRefuteFrom 971477049 INP_ALL 7 :=
   transportA [(26,28),(20,22),(14,16),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s191_a2909
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s262 : SubRefuteFrom 835132480 INP_ALL 6 :=
   transportA [(28,29),(27,29),(26,29),(25,29),(24,25),(23,24),(22,28),(21,24),(20,28),(19,24),(18,29),(17,28),(16,18),(15,17),(14,24),(13,29),(12,17),(11,16),(10,22),(9,18),(8,12),(7,17),(6,23),(5,22),(4,18),(3,23),(2,18),(1,23)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s264 : SubRefuteFrom 956538432 INP_ALL 6 :=
   transportA [(28,29),(27,28),(26,29),(25,28),(24,27),(23,27),(22,27),(21,27),(20,27),(19,27),(18,27),(17,27),(16,29),(15,24),(14,17),(13,29),(12,24),(11,27),(10,15),(9,15),(8,12),(7,24),(6,27),(5,9),(4,15),(3,27),(2,15),(1,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s258 : SubRefuteFrom 6656025 INP_ALL 4 :=
   transportA [(34,35),(33,35),(32,34),(31,32),(30,33),(29,32),(28,31),(27,30),(26,29),(25,28),(24,27),(23,26),(22,25),(21,24),(20,23),(19,20),(18,19),(17,22),(16,22),(15,17),(13,18),(12,13),(11,12),(10,18),(9,11),(8,10),(7,8),(6,9),(5,8),(4,7),(3,6),(2,5),(1,2),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s259 : SubRefuteFrom 939753528 INP_ALL 4 :=
   transportA [(34,35),(33,35),(32,34),(31,33),(30,33),(29,32),(28,31),(27,30),(16,28),(15,29),(14,29),(13,29),(11,16),(10,28),(9,11),(8,10),(7,28),(6,9),(5,8),(4,7),(3,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s261 : SubRefuteFrom 13048896 INP_ALL 4 :=
   transportA [(27,29),(25,28),(24,27),(23,24),(22,25),(21,26),(20,25),(19,25),(18,24),(17,21),(16,20),(15,19),(14,15),(13,14),(12,13),(11,22),(8,16),(7,8),(6,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s263 : SubRefuteFrom 419534400 INP_ALL 4 :=
   transportA [(27,29),(25,26),(24,25),(21,23),(19,22),(18,21),(17,20),(16,19),(15,18),(14,17),(13,14),(12,13),(9,11),(7,8),(6,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
 abbrev Ls265 : List (ℕ × ℕ) := [(971247225,9),(971477049,8),(835132480,7),(956538432,7),(6657600,6),(14913024,6),(6656025,5),(939753528,5),(13048896,5),(419534400,5)]
@@ -6044,32 +5782,18 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os265 : rs265.all (fs265 9) = true := by decide +kernel
 lemma s265 : SubRefuteFrom 971480697 INP_ALL 9 := prove_submatAS cs265 (bc s255 (bc s260 (bc s262 (bc s264 (bc s226 (bc s220 (bc s258 (bc s259 (bc s261 (bc s263 ball_nil)))))))))) os265
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s266 : SubRefuteFrom 357827925 INP_ALL 6 :=
   transportA [(28,29),(26,28),(25,26),(24,25),(22,26),(21,26),(20,28),(19,26),(18,24),(17,28),(16,26),(15,24),(14,26),(13,24),(11,24),(10,11),(8,26),(7,28),(6,7),(4,5),(1,4),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s267 : SubRefuteFrom 630458725 INP_ALL 6 :=
   transportA [(25,26),(24,25),(23,24),(22,24),(21,24),(20,26),(19,24),(18,29),(17,26),(16,24),(15,29),(14,24),(13,29),(8,11),(7,11),(6,7),(5,20),(2,18),(1,23),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s268 : SubRefuteFrom 889195893 INP_ALL 6 :=
   transportA [(27,28),(25,28),(24,26),(23,26),(22,26),(21,26),(20,26),(19,26),(18,26),(17,26),(12,14),(11,24),(10,13),(9,12),(8,9),(6,9),(5,28),(4,7),(2,10),(1,4),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s269 : SubRefuteFrom 903089472 INP_ALL 6 :=
   transportA [(28,29),(27,29),(26,28),(25,29),(24,29),(23,24),(22,23),(21,29),(20,29),(19,24),(17,23),(16,20),(15,29),(14,24),(13,18),(12,20),(11,26),(10,11),(9,29),(8,26),(7,20),(6,23),(5,11),(4,29),(3,23),(2,29),(1,23)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s270 : SubRefuteFrom 903086133 INP_ALL 6 :=
   transportA [(26,28),(23,29),(22,26),(21,24),(20,26),(19,24),(17,24),(16,18),(15,24),(14,18),(13,24),(12,18),(11,24),(10,18),(8,24),(7,8),(6,7),(4,23),(3,6),(2,29),(1,3),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s60_a3355
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s250 : SubRefuteFrom 834928689 INP_ALL 5 :=
   transportA [(24,25),(18,19),(10,11),(9,11),(8,10),(7,9),(6,9),(5,8),(4,7),(3,6),(2,3),(1,2),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s113 : SubRefuteFrom 9701733 INP_ALL 4 :=
   transportA [(27,29),(26,28),(25,28),(24,27),(23,24),(22,26),(21,26),(20,25),(19,25),(18,24),(17,22),(16,21),(15,19),(14,17),(13,16),(12,15),(11,20),(10,14),(9,14),(7,13),(6,12),(5,10),(4,9),(3,7),(2,4),(1,3),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
 abbrev Ls271 : List (ℕ × ℕ) := [(357827925,7),(630458725,7),(889195893,7),(903089472,7),(886050100,7),(903086133,7),(5506389,6),(13634868,6),(630456357,6),(834928689,6),(834931776,6),(872418612,6),(9701733,5),(357826581,5),(822086769,5),(886050048,5)]
@@ -6083,8 +5807,6 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os271 : rs271.all (fs271 8) = true := by decide +kernel
 lemma s271 : SubRefuteFrom 903089525 INP_ALL 8 := prove_submatAS cs271 (bc s266 (bc s267 (bc s268 (bc s269 (bc s60 (bc s270 (bc s62 (bc s58 (bc s126 (bc s250 (bc s251 (bc s59 (bc s113 (bc s63 (bc s56 (bc s14 ball_nil)))))))))))))))) os271
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s272 : SubRefuteFrom 1006882560 INP_ALL 6 :=
   transportA [(27,29),(26,27),(25,28),(24,29),(23,29),(22,29),(21,29),(20,29),(19,29),(18,29),(16,27),(15,26),(14,17),(13,29),(12,27),(11,14),(10,15),(9,15),(8,14),(7,26),(6,27),(5,9),(4,15),(3,27),(2,15),(1,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
 abbrev Ls273 : List (ℕ × ℕ) := [(1006882560,7),(872418612,6),(939527736,6)]
@@ -6098,12 +5820,8 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os273 : rs273.all (fs273 7) = true := by decide +kernel
 lemma s273 : SubRefuteFrom 1006882620 INP_ALL 7 := prove_submatAS cs273 (bc s272 (bc s59 (bc s99 ball_nil))) os273
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s244 : SubRefuteFrom 7722816 INP_ALL 6 :=
   transportA [(28,29),(27,28),(26,27),(24,27),(23,26),(22,25),(21,24),(20,23),(18,21),(17,21),(16,18),(15,20),(14,20),(13,18),(12,20),(11,14),(10,15),(9,15),(8,14),(7,20),(6,21),(5,9),(4,15),(3,21),(2,15),(1,21)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s274 : SubRefuteFrom 15978240 INP_ALL 6 :=
   transportA [(28,29),(27,28),(26,27),(24,27),(23,26),(22,25),(21,24),(20,23),(19,23),(18,23),(16,21),(15,20),(14,17),(13,23),(12,21),(11,14),(10,15),(9,15),(8,14),(7,20),(6,21),(5,9),(4,15),(3,21),(2,15),(1,21)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
 abbrev Ls275 : List (ℕ × ℕ) := [(971480697,10),(903089525,9),(1006882620,8),(766955565,8),(7722816,7),(15978240,7)]
@@ -6119,22 +5837,14 @@ lemma os275 : rs275.all (fs275 10) = true := by decide +kernel
 lemma s275 : SubRefuteFrom 1039654781 INP_ALL 10 := prove_submatAS cs275 (bc s265 (bc s271 (bc s273 (bc s191 (bc s244 (bc s274 ball_nil)))))) os275
 lemma s255_a3675 : SubRefuteFrom 971247225 (inpA 3675) 8 :=
   subRefuteFrom_mono (by decide +kernel) s255
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s281 : SubRefuteFrom 56922213749 INP_ALL 8 :=
   transportA [(33,35),(32,34),(31,32),(29,35),(28,34),(27,32),(26,30),(25,30),(24,30),(21,34),(20,21),(10,18),(9,30),(8,9),(4,23),(3,35),(2,3),(0,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s255_a3675
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s282 : SubRefuteFrom 52626395185 INP_ALL 6 :=
   transportA [(33,34),(32,34),(21,22),(20,22),(15,16),(14,16),(3,4),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193_a2413
 lemma s101_a3611 : SubRefuteFrom 954207800 (inpA 3611) 6 :=
   subRefuteFrom_mono (by decide +kernel) s101
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s279 : SubRefuteFrom 56922210357 INP_ALL 6 :=
   transportA [(33,35),(32,35),(31,34),(30,32),(29,30),(28,35),(27,34),(26,32),(25,32),(24,32),(23,30),(22,35),(21,32),(20,35),(19,35),(17,35),(16,18),(15,35),(14,18),(13,35),(12,18),(11,35),(10,18),(9,30),(8,9),(7,8),(6,7),(4,23),(3,35),(2,6),(1,3),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s101_a3611
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s283 : SubRefuteFrom 22554169344 INP_ALL 4 :=
   transportA [(33,34),(32,34),(31,32),(30,32),(29,34),(28,30),(27,32),(26,32),(23,32),(22,30),(21,23),(20,30),(19,21),(18,19),(16,18),(15,18),(14,30),(13,18),(11,30),(10,18),(9,12),(8,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
 abbrev Ls284 : List (ℕ × ℕ) := [(39738298405,7),(52626395185,7),(56922210357,7),(13844532,5),(22554169344,5)]
@@ -6148,20 +5858,12 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os284 : rs284.all (fs284 7) = true := by decide +kernel
 lemma s284 : SubRefuteFrom 56922427445 INP_ALL 7 := prove_submatAS cs284 (bc s193 (bc s282 (bc s279 (bc s85 (bc s283 ball_nil))))) os284
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s285 : SubRefuteFrom 52626398272 INP_ALL 6 :=
   transportA [(33,34),(32,34),(21,22),(20,22),(15,16),(14,16),(10,11),(9,10),(8,11),(7,10),(5,11),(4,10),(3,6),(2,10),(1,6),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193_a2413
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s286 : SubRefuteFrom 5592405 INP_ALL 6 :=
   transportA [(28,29),(27,28),(24,27),(23,26),(22,25),(21,24),(20,23),(19,21),(18,19),(16,17),(12,13),(11,12),(10,11),(8,14),(7,16),(6,7),(4,5),(1,4),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s287 : SubRefuteFrom 13847860 INP_ALL 6 :=
   transportA [(28,29),(27,28),(26,27),(24,27),(23,26),(22,25),(21,24),(20,21),(15,16),(13,16),(11,17),(10,16),(9,16),(8,14),(7,16),(3,4),(1,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s288 : SubRefuteFrom 22554170688 INP_ALL 6 :=
   transportA [(33,34),(31,34),(30,32),(29,30),(28,34),(27,32),(26,34),(25,32),(22,32),(21,32),(20,34),(19,32),(18,30),(17,34),(15,32),(13,30),(12,16),(11,12),(10,30),(9,32),(8,14),(7,16),(6,34),(5,30),(4,32),(3,34),(2,32),(1,34)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
 abbrev Ls289 : List (ℕ × ℕ) := [(56922213749,9),(56922427445,8),(39738298405,7),(52626395185,7),(52626398272,7),(5592405,7),(13847860,7),(22554170688,7)]
@@ -6175,16 +5877,10 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os289 : rs289.all (fs289 9) = true := by decide +kernel
 lemma s289 : SubRefuteFrom 56922430837 INP_ALL 9 := prove_submatAS cs289 (bc s281 (bc s284 (bc s193 (bc s282 (bc s285 (bc s286 (bc s287 (bc s288 ball_nil)))))))) os289
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s276 : SubRefuteFrom 39738149221 INP_ALL 6 :=
   transportA [(16,17),(15,16),(14,15),(13,15),(11,14),(10,13),(9,12),(8,10),(7,9),(6,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193_a2413
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s290 : SubRefuteFrom 11717420 INP_ALL 5 :=
   transportA [(31,33),(30,31),(29,32),(28,31),(27,28),(25,30),(24,28),(23,29),(22,28),(21,25),(20,27),(19,27),(17,26),(16,25),(15,24),(14,22),(13,19),(12,18),(11,16),(10,13),(8,11),(7,12),(6,8),(5,10),(4,7),(3,6),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s215 : SubRefuteFrom 13962105664 INP_ALL 5 :=
   transportA [(25,27),(24,25),(23,26),(22,25),(19,24),(17,23),(16,22),(15,19),(14,17),(13,16),(12,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
 abbrev Ls291 : List (ℕ × ℕ) := [(48330362925,8),(39738149221,7),(11717420,6),(13962105664,6)]
@@ -6198,14 +5894,10 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os291 : rs291.all (fs291 8) = true := by decide +kernel
 lemma s291 : SubRefuteFrom 48330365805 INP_ALL 8 := prove_submatAS cs291 (bc s198 (bc s276 (bc s290 (bc s215 ball_nil)))) os291
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s293 : SubRefuteFrom 64440487680 INP_ALL 7 :=
   transportA [(31,35),(30,34),(29,33),(28,32),(27,35),(26,34),(25,32),(24,32),(23,33),(22,32),(21,33),(20,22),(19,32),(18,32),(17,20),(15,32),(14,16),(13,14),(12,14),(11,34),(9,22),(8,16),(7,34),(6,10),(5,22),(4,16),(3,34),(2,10),(1,16),(0,16)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s191_a2909
 lemma s198_a2925 : SubRefuteFrom 48330362925 (inpA 2925) 7 :=
   subRefuteFrom_mono (by decide +kernel) s198
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s296 : SubRefuteFrom 61218459705 INP_ALL 7 :=
   transportA [(32,34),(20,22),(14,16),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s198_a2925
 abbrev Ls297 : List (ℕ × ℕ) := [(5506389,6),(6555225,6)]
@@ -6221,16 +5913,10 @@ lemma os297 : rs297.all (fs297 6) = true := by decide +kernel
 lemma s297 : SubRefuteFrom 7604061 INP_ALL 6 := prove_submatAS cs297 (bc s62 (bc s39 ball_nil)) os297
 lemma s297_a1867 : SubRefuteFrom 7604061 (inpA 1867) 6 :=
   subRefuteFrom_mono (by decide +kernel) s297
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s298 : SubRefuteFrom 14913080 INP_ALL 6 :=
   transportA [(20,23),(18,23),(17,18),(16,17),(15,17),(14,15),(13,17),(12,15),(10,23),(8,17),(7,15),(6,11),(5,9),(4,21),(2,15),(1,9),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297_a1867
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s299 : SubRefuteFrom 26850203200 INP_ALL 6 :=
   transportA [(32,34),(31,33),(30,34),(29,30),(28,33),(27,34),(26,30),(25,33),(24,34),(23,30),(21,34),(20,33),(19,21),(17,30),(16,33),(15,21),(14,15),(13,30),(12,21),(11,33),(10,18),(9,30),(8,12),(7,15),(5,9),(4,21),(3,33),(2,15),(1,9),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297_a1867
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s300 : SubRefuteFrom 31146116928 INP_ALL 6 :=
   transportA [(33,34),(32,34),(31,33),(30,32),(29,30),(28,34),(27,33),(26,32),(25,30),(24,34),(23,33),(19,32),(17,30),(16,34),(15,33),(14,32),(13,30),(12,34),(11,33),(7,32),(5,30),(4,34),(3,33),(2,32),(1,30),(0,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297_a1867
 abbrev Ls301 : List (ℕ × ℕ) := [(56922430837,10),(48330365805,9),(64440487680,8),(61218459705,8),(7604061,7),(14913080,7),(26850203200,7),(31146116928,7)]
@@ -6244,20 +5930,12 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os301 : rs301.all (fs301 10) = true := by decide +kernel
 lemma s301 : SubRefuteFrom 65514495869 INP_ALL 10 := prove_submatAS cs301 (bc s289 (bc s291 (bc s293 (bc s296 (bc s297 (bc s298 (bc s299 (bc s300 ball_nil)))))))) os301
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s348 : SubRefuteFrom 872631604 INP_ALL 6 :=
   transportA [(27,28),(25,28),(15,16),(13,16),(11,17),(10,16),(9,16),(8,14),(7,16),(3,4),(1,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s349 : SubRefuteFrom 839065650 INP_ALL 5 :=
   transportA [(28,29),(25,28),(23,25),(22,29),(21,23),(20,22),(19,28),(18,21),(17,20),(16,19),(15,18),(14,15),(13,14),(11,25),(10,29),(9,11),(8,10),(7,28),(6,9),(5,8),(4,7),(3,6),(2,3),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s351 : SubRefuteFrom 224694 INP_ALL 5 :=
   transportA [(32,33),(31,33),(29,32),(28,31),(27,28),(26,28),(25,30),(24,29),(23,29),(22,28),(21,24),(20,22),(19,27),(18,22),(17,26),(16,25),(15,24),(14,23),(13,22),(12,21),(11,20),(10,19),(9,15),(8,11),(7,18),(6,17),(5,15),(4,12),(3,9),(2,6),(1,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s350 : SubRefuteFrom 91542 INP_ALL 4 :=
   transportA [(34,35),(33,35),(32,34),(31,33),(30,33),(29,32),(28,31),(27,30),(26,29),(25,28),(24,27),(23,26),(22,25),(21,24),(20,23),(19,22),(18,21),(17,19),(15,20),(14,19),(12,18),(11,15),(9,17),(8,15),(6,12),(5,11),(4,9),(3,6),(2,5),(1,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 abbrev Ls352 : List (ℕ × ℕ) := [(637692326,7),(872631604,7),(637689894,6),(838864050,6),(839065650,6),(872418612,6),(839068800,6),(224694,6),(91542,5)]
@@ -6273,20 +5951,12 @@ lemma os352 : rs352.all (fs352 8) = true := by decide +kernel
 lemma s352 : SubRefuteFrom 906194358 INP_ALL 8 := prove_submatAS cs352 (bc s167 (bc s348 (bc s146 (bc s92 (bc s349 (bc s59 (bc s19 (bc s351 (bc s350 ball_nil))))))))) os352
 lemma s352_a3479 : SubRefuteFrom 906194358 (inpA 3479) 8 :=
   subRefuteFrom_mono (by decide +kernel) s352
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s307 : SubRefuteFrom 869219520 INP_ALL 8 :=
   transportA [(24,26),(23,24),(22,24),(21,22),(20,24),(19,23),(18,19),(17,28),(16,25),(15,22),(14,24),(13,29),(12,19),(11,16),(10,13),(9,23),(8,12),(7,17),(6,18),(5,22),(4,19),(3,23),(2,18),(1,23)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s352_a3479
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s245 : SubRefuteFrom 436315776 INP_ALL 5 :=
   transportA [(27,29),(21,23),(20,22),(19,20),(18,21),(17,20),(16,19),(15,18),(14,17),(13,14),(9,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s233 : SubRefuteFrom 939757056 INP_ALL 5 :=
   transportA [(28,29),(27,28),(26,28),(25,28),(23,27),(22,28),(21,23),(20,22),(19,29),(18,21),(17,20),(16,19),(15,18),(9,11),(8,11),(7,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s308 : SubRefuteFrom 698781696 INP_ALL 3 :=
   transportA [(33,35),(32,34),(31,34),(30,33),(29,32),(28,31),(27,30),(26,28),(25,26),(24,25),(23,24),(22,24),(21,29),(20,24),(19,29),(18,27),(17,29),(16,24),(15,24),(14,17),(13,27),(12,29),(11,12),(10,15),(9,24),(8,17),(7,27),(6,29),(5,24),(4,27),(3,29),(2,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
 abbrev Ls309 : List (ℕ × ℕ) := [(698781696,4)]
@@ -6311,16 +5981,10 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os310 : rs310.all (fs310 9) = true := by decide +kernel
 lemma s310 : SubRefuteFrom 1005567680 INP_ALL 9 := prove_submatAS cs310 (bc s307 (bc s226 (bc s38 (bc s245 (bc s102 (bc s233 (bc s309 ball_nil))))))) os310
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s311 : SubRefuteFrom 54761045184 INP_ALL 5 :=
   transportA [(34,35),(33,34),(32,35),(31,35),(30,31),(29,35),(28,35),(27,35),(25,26),(23,25),(22,24),(21,31),(19,23),(17,22),(16,21),(15,20),(14,19),(13,18),(12,15),(11,14),(10,30),(9,30),(8,12),(7,8),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s312 : SubRefuteFrom 55616474304 INP_ALL 5 :=
   transportA [(33,35),(32,34),(29,34),(28,34),(27,31),(26,28),(25,28),(23,34),(22,28),(21,34),(20,28),(18,30),(17,18),(16,17),(15,16),(14,15),(13,14),(12,13),(11,12),(10,30),(9,30),(8,24),(7,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s313 : SubRefuteFrom 55616679936 INP_ALL 5 :=
   transportA [(33,35),(32,34),(31,34),(29,31),(28,31),(27,34),(26,28),(23,31),(22,25),(21,31),(20,25),(18,30),(17,18),(16,24),(15,24),(14,24),(13,30),(12,30),(11,24),(10,12),(9,30),(8,24),(7,12),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
 abbrev Ls314 : List (ℕ × ℕ) := [(54526160000,7),(54761045184,6),(55616474304,6),(55616679936,6)]
@@ -6345,26 +6009,16 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os315 : rs315.all (fs315 7) = true := by decide +kernel
 lemma s315 : SubRefuteFrom 55630049280 INP_ALL 7 := prove_submatAS cs315 ball_nil os315
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s317 : SubRefuteFrom 53700406400 INP_ALL 6 :=
   transportA [(32,33),(31,32),(20,21),(19,20),(14,15),(13,14),(8,9),(7,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s319 : SubRefuteFrom 54539062400 INP_ALL 6 :=
   transportA [(33,35),(32,33),(31,32),(27,29),(26,28),(24,29),(23,28),(21,23),(20,25),(19,28),(18,29),(17,25),(16,28),(15,29),(9,11),(8,9),(7,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s51 : SubRefuteFrom 20406076608 INP_ALL 5 :=
   transportA [(33,34),(32,34),(29,34),(28,31),(27,30),(26,31),(25,30),(23,34),(22,23),(20,30),(19,31),(18,20),(10,22),(9,22),(8,22),(7,18),(6,19),(5,22),(4,18),(3,19),(2,18),(1,19)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s12_a2457
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s280 : SubRefuteFrom 52626197568 INP_ALL 5 :=
   transportA [(34,35),(33,34),(32,35),(31,34),(30,35),(29,30),(28,34),(27,35),(26,34),(25,35),(23,34),(22,30),(21,30),(20,30),(19,35),(18,19),(11,18),(10,22),(9,18),(8,22),(7,18),(6,23),(5,22),(4,18),(3,23),(2,18),(1,23)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s12_a2457
 lemma s135_a985 : SubRefuteFrom 255590415 (inpA 985) 5 :=
   subRefuteFrom_mono (by decide +kernel) s135
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s320 : SubRefuteFrom 38177484800 INP_ALL 5 :=
   transportA [(34,35),(33,35),(32,35),(29,31),(28,35),(27,29),(26,30),(25,30),(23,35),(22,31),(21,23),(20,35),(19,35),(18,29),(17,19),(16,31),(15,19),(14,31),(13,31),(12,25),(11,19),(10,13),(9,31),(8,25),(7,19),(6,13),(5,31),(4,25),(3,19),(2,13),(1,31),(0,25)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s135_a985
 abbrev Ls321 : List (ℕ × ℕ) := [(869219520,9),(55616683200,8),(55630049280,8),(53700406400,7),(54539062400,7),(20406076608,6),(52626197568,6),(38177484800,6)]
@@ -6378,22 +6032,14 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os321 : rs321.all (fs321 9) = true := by decide +kernel
 lemma s321 : SubRefuteFrom 55630052544 INP_ALL 9 := prove_submatAS cs321 (bc s307 (bc s314 (bc s315 (bc s317 (bc s319 (bc s51 (bc s280 (bc s320 ball_nil)))))))) os321
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s224 : SubRefuteFrom 26850201600 INP_ALL 4 :=
   transportA [(33,35),(31,33),(30,31),(21,34),(20,22),(19,34),(18,34),(17,22),(16,22),(15,30),(14,18),(13,34),(12,30),(11,12),(10,18),(9,30),(8,30),(7,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s240 : SubRefuteFrom 27269529600 INP_ALL 4 :=
   transportA [(33,35),(31,33),(30,31),(27,30),(26,28),(25,30),(24,34),(23,28),(21,24),(20,30),(19,34),(18,30),(17,28),(16,22),(15,24),(14,18),(13,34),(12,30),(11,24),(10,18),(9,30),(8,30),(7,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 lemma s309_a2654 : SubRefuteFrom 698784320 (inpA 2654) 4 :=
   subRefuteFrom_mono (by decide +kernel) s309
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s322 : SubRefuteFrom 62159818752 INP_ALL 4 :=
   transportA [(34,35),(32,34),(31,35),(30,34),(28,33),(27,35),(26,28),(25,30),(24,28),(23,27),(22,34),(21,33),(20,24),(19,30),(18,34),(17,28),(16,24),(15,34),(14,16),(13,30),(12,16),(11,24),(10,12),(9,30),(8,12),(7,12),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s309_a2654
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s246 : SubRefuteFrom 28353601536 INP_ALL 3 :=
   transportA [(34,35),(33,35),(31,32),(26,28),(24,27),(23,28),(22,25),(21,27),(20,28),(19,25),(18,27),(17,28),(16,27),(15,16),(14,25),(13,15),(12,13),(11,28),(10,27),(9,16),(8,25),(7,15),(6,13),(5,16),(4,15),(3,13),(2,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
 abbrev Ls323 : List (ℕ × ℕ) := [(55630049280,8),(26850201600,5),(27269529600,5),(62159818752,5),(187478016,4),(698781696,4),(28353601536,4)]
@@ -6409,16 +6055,10 @@ lemma os323 : rs323.all (fs323 8) = true := by decide +kernel
 lemma s323 : SubRefuteFrom 64356331520 INP_ALL 8 := prove_submatAS cs323 (bc s315 (bc s224 (bc s240 (bc s322 (bc s211 (bc s308 (bc s246 ball_nil))))))) os323
 lemma s218_a2967 : SubRefuteFrom 771943342 (inpA 2967) 7 :=
   subRefuteFrom_mono (by decide +kernel) s218
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s325 : SubRefuteFrom 62159822400 INP_ALL 7 :=
   transportA [(32,35),(31,34),(30,33),(29,33),(28,35),(27,34),(26,30),(25,28),(24,29),(23,27),(22,24),(21,35),(20,29),(19,27),(18,24),(17,35),(16,30),(15,35),(14,17),(13,29),(12,27),(11,15),(10,33),(9,30),(8,12),(7,24),(6,15),(5,9),(4,27),(3,33),(2,15),(1,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218_a2967
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s328 : SubRefuteFrom 29444126400 INP_ALL 7 :=
   transportA [(32,34),(31,34),(29,33),(28,31),(27,34),(26,28),(25,30),(24,25),(23,27),(22,24),(21,31),(20,25),(19,27),(18,24),(17,31),(16,30),(15,31),(14,25),(12,15),(11,27),(10,33),(9,30),(8,24),(7,12),(6,27),(5,9),(4,15),(3,33),(2,27),(1,15)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218_a2967
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s247 : SubRefuteFrom 28353603200 INP_ALL 6 :=
   transportA [(32,35),(31,32),(26,28),(25,28),(24,27),(23,25),(22,28),(21,27),(17,25),(16,28),(15,27),(14,17),(13,14),(8,11),(7,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
 abbrev Ls329 : List (ℕ × ℕ) := [(61069299200,7),(28353603200,7)]
@@ -6432,8 +6072,6 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os329 : rs329.all (fs329 7) = true := by decide +kernel
 lemma s329 : SubRefuteFrom 63250345600 INP_ALL 7 := prove_submatAS cs329 (bc s235 (bc s247 ball_nil)) os329
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s330 : SubRefuteFrom 27269531200 INP_ALL 6 :=
   transportA [(33,34),(32,33),(31,34),(30,33),(29,30),(27,30),(26,34),(25,33),(23,27),(21,34),(20,28),(19,30),(17,21),(16,33),(15,24),(14,27),(13,30),(12,21),(11,33),(10,18),(9,30),(8,24),(7,27),(5,9),(4,21),(3,33),(2,27),(1,9),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297_a1867
 abbrev Ls331 : List (ℕ × ℕ) := [(1005567680,10),(55630052544,10),(64356331520,9),(62159822400,8),(29444126400,8),(63250345600,8),(26850203200,7),(27269531200,7)]
@@ -6447,12 +6085,8 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os331 : rs331.all (fs331 10) = true := by decide +kernel
 lemma s331 : SubRefuteFrom 64356335296 INP_ALL 10 := prove_submatAS cs331 (bc s310 (bc s321 (bc s323 (bc s325 (bc s328 (bc s329 (bc s299 (bc s330 ball_nil)))))))) os331
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s411 : SubRefuteFrom 647498150 INP_ALL 6 :=
   transportA [(34,35),(33,34),(32,33),(31,33),(29,32),(28,31),(27,30),(26,28),(25,27),(23,26),(20,25),(19,29),(18,29),(16,17),(15,16),(13,15),(12,13),(11,14),(10,13),(9,12),(8,10),(7,9),(5,25),(2,29),(1,26),(0,26)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193_a2413
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s412 : SubRefuteFrom 920128896 INP_ALL 6 :=
   transportA [(28,29),(27,29),(26,28),(25,29),(24,25),(23,25),(22,29),(21,23),(20,29),(19,25),(18,19),(17,20),(16,23),(15,29),(14,25),(13,19),(12,23),(11,26),(10,11),(9,29),(8,26),(7,20),(6,23),(5,11),(4,29),(3,23),(2,29),(1,23)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
 abbrev Ls413 : List (ℕ × ℕ) := [(851971250,8),(647498150,7),(920128896,7),(886050100,7),(13634868,6),(872418612,6),(647495718,6),(886050048,5)]
@@ -6468,20 +6102,12 @@ lemma os413 : rs413.all (fs413 8) = true := by decide +kernel
 lemma s413 : SubRefuteFrom 920128950 INP_ALL 8 := prove_submatAS cs413 (bc s97 (bc s411 (bc s412 (bc s60 (bc s58 (bc s59 (bc s12 (bc s14 ball_nil)))))))) os413
 lemma s413_a3483 : SubRefuteFrom 920128950 (inpA 3483) 8 :=
   subRefuteFrom_mono (by decide +kernel) s413
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s334 : SubRefuteFrom 869010675 INP_ALL 8 :=
   transportA [(24,26),(18,20),(11,28),(10,29),(8,24),(7,25),(6,8),(5,22),(4,23),(2,18),(1,19),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s413_a3483
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s337 : SubRefuteFrom 55616474355 INP_ALL 7 :=
   transportA [(33,35),(32,34),(27,35),(26,34),(25,28),(24,34),(23,31),(22,30),(21,25),(20,34),(19,31),(18,30),(17,25),(16,34),(15,31),(14,30),(13,34),(11,24),(10,30),(9,30),(7,10),(6,8),(5,28),(4,34),(3,34),(2,10),(1,4),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218_a2967
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s277 : SubRefuteFrom 52626194481 INP_ALL 5 :=
   transportA [(34,35),(33,34),(32,35),(31,34),(29,35),(28,34),(27,30),(26,34),(25,30),(23,34),(22,30),(21,30),(20,30),(19,35),(18,19),(5,22),(4,18),(3,18),(2,18),(1,23),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s12_a2457
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s339 : SubRefuteFrom 38177341475 INP_ALL 5 :=
   transportA [(34,35),(33,35),(32,35),(29,31),(28,35),(27,29),(26,30),(25,30),(23,35),(22,31),(21,23),(20,35),(19,35),(18,29),(17,31),(16,31),(15,31),(14,31),(13,31),(12,31),(11,31),(10,31),(9,31),(8,31),(7,31),(6,31),(5,19),(4,31),(3,19),(2,31),(1,31),(0,25)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s135_a985
 abbrev Ls340 : List (ℕ × ℕ) := [(869010675,9),(55616474355,8),(54539062400,7),(20406076608,6),(52626194481,6),(52626197568,6),(38177341475,6)]
@@ -6495,16 +6121,10 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os340 : rs340.all (fs340 9) = true := by decide +kernel
 lemma s340 : SubRefuteFrom 55629843699 INP_ALL 9 := prove_submatAS cs340 (bc s334 (bc s337 (bc s319 (bc s51 (bc s277 (bc s280 (bc s339 ball_nil))))))) os340
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s342 : SubRefuteFrom 55629840384 INP_ALL 5 :=
   transportA [(33,35),(32,34),(31,35),(29,31),(28,34),(27,29),(26,28),(24,28),(22,34),(21,35),(20,30),(19,31),(18,34),(17,19),(16,22),(15,23),(14,18),(13,19),(12,22),(11,23),(10,18),(9,19),(8,22),(7,23),(6,18),(5,19),(4,22),(3,23),(2,18),(1,19),(0,22)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s135_a985
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s343 : SubRefuteFrom 38177341440 INP_ALL 3 :=
   transportA [(34,35),(33,34),(32,35),(31,33),(30,32),(28,29),(27,29),(26,29),(25,30),(24,25),(23,24),(22,29),(21,30),(20,25),(19,35),(18,31),(17,24),(16,29),(15,30),(14,25),(13,35),(12,31),(11,24),(10,29),(9,30),(8,25),(7,35),(6,31),(5,30),(4,35),(3,31),(2,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s318 : SubRefuteFrom 54539059200 INP_ALL 3 :=
   transportA [(34,35),(31,32),(28,29),(27,28),(26,29),(24,28),(23,28),(22,29),(21,22),(20,25),(19,23),(18,19),(17,28),(16,29),(15,22),(14,25),(13,23),(12,19),(11,28),(10,29),(9,22),(8,25),(7,23),(6,19),(5,22),(4,23),(3,19),(2,19)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
 abbrev Ls344 : List (ℕ × ℕ) := [(55629840384,6),(27269529600,5),(38177341440,4),(54539059200,4)]
@@ -6518,8 +6138,6 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os344 : rs344.all (fs344 6) = true := by decide +kernel
 lemma s344 : SubRefuteFrom 64356089856 INP_ALL 6 := prove_submatAS cs344 (bc s342 (bc s240 (bc s343 (bc s318 ball_nil)))) os344
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s341 : SubRefuteFrom 53448278016 INP_ALL 4 :=
   transportA [(31,35),(30,31),(29,30),(28,34),(27,30),(26,34),(25,30),(24,34),(23,28),(21,24),(20,30),(19,34),(18,30),(17,28),(16,22),(15,24),(14,18),(13,34),(12,30),(11,24),(10,18),(9,30),(8,30),(7,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 abbrev Ls345 : List (ℕ × ℕ) := [(54539062400,7),(443025024,6),(834931776,6),(26850100800,6),(64356089856,7),(53448278016,5),(38177341440,4)]
@@ -6533,8 +6151,6 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os345 : rs345.all (fs345 8) = true := by decide +kernel
 lemma s345 : SubRefuteFrom 64356093632 INP_ALL 8 := prove_submatAS cs345 (bc s319 (bc s102 (bc s251 (bc s227 (bc s344 (bc s341 (bc s343 ball_nil))))))) os345
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s239 : SubRefuteFrom 28360312448 INP_ALL 6 :=
   transportA [(32,35),(31,32),(26,28),(24,27),(23,28),(20,25),(19,28),(18,27),(17,25),(16,28),(15,27),(8,11),(7,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
 abbrev Ls346 : List (ℕ × ℕ) := [(55629843699,10),(64356093632,9),(971247225,9),(64356089856,7),(28360312448,7),(26850100800,6)]
@@ -6548,12 +6164,8 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os346 : rs346.all (fs346 10) = true := by decide +kernel
 lemma s346 : SubRefuteFrom 64356093691 INP_ALL 10 := prove_submatAS cs346 (bc s340 (bc s345 (bc s255 (bc s344 (bc s239 (bc s227 ball_nil)))))) os346
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s354 : SubRefuteFrom 973316154 INP_ALL 6 :=
   transportA [(33,34),(32,35),(31,34),(30,33),(29,32),(28,31),(27,30),(24,25),(23,25),(22,25),(21,29),(20,22),(19,21),(18,20),(17,28),(16,28),(15,19),(14,19),(13,18),(12,14),(11,17),(10,29),(8,12),(7,11),(6,10),(5,9),(4,8),(3,7),(2,6),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s355 : SubRefuteFrom 436315802 INP_ALL 6 :=
   transportA [(34,35),(32,35),(31,34),(30,33),(29,32),(28,31),(27,30),(26,29),(25,26),(23,28),(22,28),(21,27),(20,23),(19,22),(18,21),(17,25),(16,28),(15,27),(14,20),(13,19),(12,18),(11,14),(8,17),(7,14),(6,12),(5,11),(4,8),(3,6),(2,5),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
 abbrev Ls356 : List (ℕ × ℕ) := [(906194358,9),(771943342,8),(973316154,7),(436315802,7),(939757056,6),(939527736,6)]
@@ -6567,20 +6179,12 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os356 : rs356.all (fs356 9) = true := by decide +kernel
 lemma s356 : SubRefuteFrom 1040445374 INP_ALL 9 := prove_submatAS cs356 (bc s352 (bc s218 (bc s354 (bc s355 (bc s233 (bc s99 ball_nil)))))) os356
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s336 : SubRefuteFrom 54525955250 INP_ALL 6 :=
   transportA [(34,35),(33,34),(32,33),(31,32),(28,29),(27,28),(26,29),(25,28),(24,25),(23,29),(22,28),(21,25),(17,25),(16,25),(15,29),(14,17),(13,16),(12,15),(11,25),(10,29),(9,28),(8,14),(7,13),(6,12),(5,9),(4,8),(3,6),(2,3),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s358 : SubRefuteFrom 54526156850 INP_ALL 6 :=
   transportA [(34,35),(32,33),(31,32),(28,29),(27,28),(26,29),(25,28),(24,25),(23,29),(22,28),(21,25),(16,17),(14,15),(13,14),(11,28),(10,29),(9,25),(8,11),(7,10),(6,9),(5,8),(4,7),(3,6),(2,3),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223_a3630
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s359 : SubRefuteFrom 23622411648 INP_ALL 4 :=
   transportA [(33,35),(32,33),(15,17),(14,15),(9,11),(8,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s70 : SubRefuteFrom 56706993408 INP_ALL 4 :=
   transportA [(32,35),(31,35),(27,29),(25,28),(24,29),(23,26),(22,28),(21,29),(20,26),(19,28),(18,29),(17,26),(16,28),(15,29),(14,29),(13,29),(8,11),(7,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 abbrev Ls360 : List (ℕ × ℕ) := [(906194358,9),(54526160000,7),(41439879206,7),(54525955250,7),(54526156850,7),(56706993460,7),(23622411648,5),(41439879168,5),(53687299200,5),(56706993408,5)]
@@ -6607,8 +6211,6 @@ lemma os361 : rs361.all (fs361 10) = true := by decide +kernel
 lemma s361 : SubRefuteFrom 67612438462 INP_ALL 10 := prove_submatAS cs361 (bc s356 (bc s360 (bc s235 (bc s247 (bc s185 (bc s210 (bc s197 ball_nil))))))) os361
 lemma s212_a2557 : SubRefuteFrom 51266908207 (inpA 2557) 10 :=
   subRefuteFrom_mono (by decide +kernel) s212
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s364 : SubRefuteFrom 64356331579 (inpA 3583) 10 :=
   transportA [(32,34),(26,28),(20,22),(14,16),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s212_a2557
 abbrev Ls365 : List (ℕ × ℕ) := [(436315776,6),(939757056,6)]
@@ -6665,24 +6267,14 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os369 : rs369.all (fs369 9) = true := by decide +kernel
 lemma s369 : SubRefuteFrom 528222175 (inpA 3583) 9 := prove_submatAS cs369 (bc s368 ball_nil) os369
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s332 : SubRefuteFrom 323749075 INP_ALL 6 :=
   transportA [(34,35),(33,34),(31,33),(30,31),(29,32),(28,31),(27,30),(26,29),(25,27),(24,26),(22,23),(20,22),(19,20),(17,25),(16,17),(15,16),(14,28),(13,15),(12,24),(11,14),(10,13),(9,12),(8,11),(7,9),(6,8),(5,7),(4,5),(2,10),(1,2),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193_a2413
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s93 : SubRefuteFrom 4981971 INP_ALL 5 :=
   transportA [(28,29),(27,28),(25,27),(24,27),(23,26),(22,26),(21,25),(20,24),(18,24),(17,23),(16,21),(15,20),(14,17),(13,16),(12,15),(11,14),(10,13),(9,12),(8,11),(7,9),(6,8),(5,22),(4,5),(2,18),(1,19),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s12_a2457
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s370 : SubRefuteFrom 460062747 INP_ALL 5 :=
   transportA [(26,28),(20,22),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s135_a985
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s103 : SubRefuteFrom 436209306 INP_ALL 4 :=
   transportA [(34,35),(33,35),(32,34),(31,32),(30,33),(29,32),(28,31),(27,30),(26,29),(25,26),(17,25),(16,28),(15,17),(14,16),(13,27),(12,15),(11,14),(9,14),(8,13),(7,9),(6,12),(5,11),(4,8),(3,6),(2,5),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s302 : SubRefuteFrom 323749056 INP_ALL 4 :=
   transportA [(27,29),(26,27),(25,27),(24,26),(23,24),(22,28),(21,23),(20,24),(19,21),(18,20),(11,22),(9,11),(8,28),(7,9),(6,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
 abbrev Ls371 : List (ℕ × ℕ) := [(323749075,7),(443025050,7),(443025024,6),(4981971,6),(460062747,6),(436209306,5),(323749056,5)]
@@ -6710,22 +6302,14 @@ lemma s105_a3967 : SubRefuteFrom 443025050 (inpA 3967) 6 :=
 lemma s332_a3967 : SubRefuteFrom 323749075 (inpA 3967) 6 :=
   subRefuteFrom_mono (by decide +kernel) s332
 lemma s371 : SubRefuteFrom 460064475 (inpA 3967) 8 := prove_submatAS cs371 (bc s332_a3967 (bc s105_a3967 (bc s102_a3967 (bc s93_a3967 (bc s370_a3967 (bc s103_a3967 (bc s302_a3967 ball_nil))))))) os371
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s372 : SubRefuteFrom 318846144 (inpA 3967) 5 :=
   transportA [(24,26),(21,22),(20,25),(19,21),(18,21),(17,20),(16,19),(15,18),(14,17),(13,15),(12,14),(8,28),(7,16),(6,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s9_a1426
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s50 : SubRefuteFrom 5059776 INP_ALL 5 :=
   transportA [(27,29),(26,28),(25,27),(24,27),(23,24),(21,26),(20,25),(19,24),(18,24),(17,23),(16,21),(15,20),(14,17),(13,15),(12,14),(9,11),(8,9),(7,8),(6,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s11_a3226
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s373 : SubRefuteFrom 5058579 INP_ALL 4 :=
   transportA [(34,35),(33,35),(32,34),(30,33),(29,32),(28,31),(27,30),(26,29),(25,28),(24,27),(23,26),(22,25),(21,24),(20,23),(19,21),(18,20),(17,22),(16,22),(15,17),(14,15),(13,18),(12,14),(11,12),(10,18),(9,11),(8,10),(7,8),(6,9),(5,8),(4,7),(3,6),(2,5),(1,3),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
 lemma s100_a3610 : SubRefuteFrom 954207744 (inpA 3610) 3 :=
   subRefuteFrom_mono (by decide +kernel) s100
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s374 : SubRefuteFrom 6923904 INP_ALL 3 :=
   transportA [(28,29),(27,28),(26,29),(25,28),(24,27),(23,24),(22,26),(21,23),(20,26),(19,25),(18,24),(17,23),(16,20),(15,18),(14,17),(13,14),(9,11),(8,11),(7,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s100_a3610
 abbrev Ls375 : List (ℕ × ℕ) := [(6923904,4)]
@@ -6771,28 +6355,16 @@ lemma os377 : rs377.all (fs377 10) = true := by decide +kernel
 lemma s377 : SubRefuteFrom 528349151 (inpA 3967) 10 := prove_submatAS cs377 (bc s376 ball_nil) os377
 lemma s377_a1887 : SubRefuteFrom 528349151 (inpA 1887) 10 :=
   subRefuteFrom_mono (by decide +kernel) s377
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s384 : SubRefuteFrom 33814345664 (inpA 3967) 10 :=
   transportA [(29,34),(23,33),(17,32),(11,31),(5,30),(4,34),(3,33),(2,32),(1,31),(0,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s377_a1887
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s388 : SubRefuteFrom 41886314496 (inpA 3967) 6 :=
   transportA [(34,35),(33,35),(29,35),(28,32),(27,31),(26,30),(25,35),(24,32),(23,31),(22,31),(21,31),(20,30),(19,35),(18,32),(17,19),(16,19),(15,19),(14,18),(13,23),(12,20),(11,19),(10,18),(9,23),(8,20),(7,19),(6,18),(5,23),(4,20),(3,19),(2,18),(1,23),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s203_a473
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s390 : SubRefuteFrom 42540466176 INP_ALL 5 :=
   transportA [(34,35),(33,35),(31,32),(30,35),(29,31),(28,30),(27,29),(24,26),(22,32),(21,35),(20,30),(19,31),(18,32),(17,19),(16,20),(15,23),(14,18),(13,19),(12,20),(11,23),(10,18),(9,19),(8,20),(7,23),(6,18),(5,19),(4,20),(3,23),(2,18),(1,19),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s135_a985
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s385 : SubRefuteFrom 7518056448 INP_ALL 4 :=
   transportA [(34,35),(33,35),(32,34),(30,33),(20,30),(19,20),(18,30),(17,18),(16,20),(15,30),(14,18),(13,32),(12,30),(11,12),(10,18),(9,30),(8,30),(7,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s386 : SubRefuteFrom 37590282240 INP_ALL 3 :=
   transportA [(33,34),(32,33),(31,33),(30,32),(23,31),(22,31),(21,31),(20,31),(19,30),(18,35),(17,35),(16,31),(15,30),(14,17),(13,31),(12,35),(11,12),(10,13),(9,30),(8,17),(7,31),(6,35),(5,30),(4,31),(3,35),(2,35)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s387 : SubRefuteFrom 40812306432 INP_ALL 3 :=
   transportA [(33,34),(32,35),(31,33),(22,23),(21,23),(19,20),(18,23),(16,19),(15,20),(14,17),(13,19),(12,23),(11,14),(10,13),(9,20),(8,17),(7,19),(6,23),(5,20),(4,19),(3,23),(2,23)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
 abbrev Ls391 : List (ℕ × ℕ) := [(41886314496,7),(42540466176,6),(7518056448,5),(37590282240,4),(40812306432,4)]
@@ -6814,20 +6386,12 @@ lemma s385_a3967 : SubRefuteFrom 7518056448 (inpA 3967) 4 :=
 lemma s390_a3967 : SubRefuteFrom 42540466176 (inpA 3967) 5 :=
   subRefuteFrom_mono (by decide +kernel) s390
 lemma s391 : SubRefuteFrom 42540625920 (inpA 3967) 8 := prove_submatAS cs391 (bc s388 (bc s390_a3967 (bc s385_a3967 (bc s386_a3967 (bc s387_a3967 ball_nil))))) os391
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s393 : SubRefuteFrom 41886316992 (inpA 3967) 7 :=
   transportA [(34,35),(33,35),(31,35),(26,27),(24,26),(23,27),(22,26),(21,23),(19,23),(17,25),(16,24),(15,22),(14,21),(13,16),(12,15),(10,11),(9,11),(7,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s214_a506
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s394 : SubRefuteFrom 587348160 (inpA 3967) 5 :=
   transportA [(28,29),(26,29),(24,26),(22,25),(21,22),(19,21),(18,21),(17,20),(16,19),(15,18),(14,16),(13,15),(12,14),(11,29),(10,29),(8,11),(7,17),(6,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s9_a1426
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s395 : SubRefuteFrom 637692288 (inpA 3967) 5 :=
   transportA [(28,29),(26,29),(22,25),(21,22),(19,21),(18,21),(17,20),(16,19),(15,18),(14,16),(13,15),(11,29),(10,29),(8,11),(7,17)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s9_a1426
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s396 : SubRefuteFrom 40358906176 INP_ALL 5 :=
   transportA [(34,35),(33,35),(28,29),(27,29),(22,23),(21,23),(10,11),(9,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
 abbrev Ls397 : List (ℕ × ℕ) := []
@@ -6852,8 +6416,6 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os398 : rs398.all (fs398 6) = true := by decide +kernel
 lemma s398 : SubRefuteFrom 42540468672 INP_ALL 6 := prove_submatAS cs398 (bc s396 (bc s390 (bc s397 ball_nil))) os398
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s392 : SubRefuteFrom 7518056896 INP_ALL 5 :=
   transportA [(31,33),(25,27),(23,26),(22,25),(21,24),(19,24),(17,23),(16,22),(15,21),(14,17),(13,16),(12,15),(7,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
 abbrev Ls399 : List (ℕ × ℕ) := [(42540625920,9),(41886316992,8),(587348160,6),(637692288,6),(42540468672,7),(7518056896,6)]
@@ -6904,28 +6466,16 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os402 : rs402.all (fs402 10) = true := by decide +kernel
 lemma s402 : SubRefuteFrom 937393655 INP_ALL 10 := prove_submatAS cs402 (bc s271 (bc s352 (bc s307 ball_nil))) os402
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s405 : SubRefuteFrom 55616679987 INP_ALL 7 :=
   transportA [(33,35),(32,34),(30,31),(28,34),(27,35),(26,28),(24,30),(23,24),(22,31),(21,34),(20,30),(19,24),(18,31),(17,28),(16,30),(15,34),(14,16),(13,31),(11,24),(10,13),(9,30),(8,12),(7,13),(5,25),(4,31),(3,31),(2,13),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218_a2967
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s407 : SubRefuteFrom 54774411315 INP_ALL 7 :=
   transportA [(33,34),(32,34),(31,32),(21,22),(20,22),(19,20),(15,16),(14,16),(13,14),(3,4),(2,4),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s198_a2925
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s257 : SubRefuteFrom 835129393 INP_ALL 6 :=
   transportA [(27,28),(26,28),(25,28),(24,25),(23,24),(22,28),(21,24),(20,28),(19,24),(18,29),(17,28),(15,17),(14,24),(13,29),(12,17),(11,16),(10,12),(9,17),(8,12),(7,17),(5,22),(4,18),(3,18),(2,18),(1,23),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s406 : SubRefuteFrom 13312050 INP_ALL 4 :=
   transportA [(34,35),(33,35),(32,34),(31,33),(30,33),(29,32),(28,31),(27,30),(26,29),(25,28),(24,27),(23,26),(22,25),(21,24),(20,21),(19,20),(16,22),(13,23),(11,16),(10,22),(9,11),(8,10),(7,22),(6,9),(5,8),(4,7),(3,6),(2,3),(1,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s381 : SubRefuteFrom 20406153216 INP_ALL 4 :=
   transportA [(34,35),(33,35),(32,33),(30,32),(21,22),(20,22),(19,30),(17,22),(16,22),(15,30),(14,18),(13,34),(12,30),(11,12),(10,18),(9,30),(8,30),(7,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s403 : SubRefuteFrom 587345955 INP_ALL 4 :=
   transportA [(28,29),(27,28),(25,27),(24,26),(23,25),(22,24),(21,23),(20,29),(19,22),(18,21),(17,20),(16,19),(15,18),(14,16),(13,15),(12,14),(11,25),(10,29),(9,11),(8,24),(7,10),(6,9),(5,8),(4,7),(3,6),(2,4),(1,3),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s14_a3354
 abbrev Ls408 : List (ℕ × ℕ) := [(55616679987,8),(54774411315,8),(55630049280,8),(835129393,7),(54526156850,7),(834928689,6),(839065650,6),(851968050,6),(52626194481,6),(38177484800,6),(5058579,5),(13312050,5),(20406153216,5),(587345955,5)]
@@ -6970,8 +6520,6 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os410 : rs410.all (fs410 10) = true := by decide +kernel
 lemma s410 : SubRefuteFrom 64356331579 (inpA 3967) 10 := prove_submatAS cs410 (bc s408_a3967 ball_nil) os410
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s415 : SubRefuteFrom 58902187392 INP_ALL 7 :=
   transportA [(33,35),(32,34),(31,35),(30,32),(29,32),(28,32),(27,31),(26,34),(25,26),(24,25),(22,32),(21,35),(20,22),(19,28),(18,29),(17,20),(16,26),(15,32),(14,28),(13,26),(12,26),(11,22),(9,22),(8,28),(7,34),(6,10),(5,22),(4,28),(3,34),(2,10),(1,28),(0,28)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s191_a2909
 abbrev Ls416 : List (ℕ × ℕ) := [(851968050,6)]
@@ -6985,12 +6533,8 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os416 : rs416.all (fs416 6) = true := by decide +kernel
 lemma s416 : SubRefuteFrom 58902183990 INP_ALL 6 := prove_submatAS cs416 (bc s13 ball_nil) os416
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s414 : SubRefuteFrom 23628088704 INP_ALL 4 :=
   transportA [(33,35),(32,33),(21,22),(19,22),(18,19),(17,20),(16,22),(15,19),(14,19),(13,19),(9,11),(8,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23_a3238
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s417 : SubRefuteFrom 41449684992 INP_ALL 3 :=
   transportA [(34,35),(33,34),(32,33),(31,33),(28,29),(27,29),(26,29),(24,26),(23,26),(22,29),(21,25),(20,25),(19,23),(18,19),(17,26),(16,29),(15,20),(14,25),(13,23),(12,19),(11,26),(10,29),(9,20),(8,25),(7,23),(6,19),(5,20),(4,23),(3,19),(2,19)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s68_a3363
 abbrev Ls418 : List (ℕ × ℕ) := [(920128950,9),(58902187392,8),(54525955250,7),(54539062400,7),(55848209716,7),(56706993460,7),(647495718,6),(58902183990,7),(23628088704,5),(56706993408,5),(41449684992,4)]
@@ -7015,22 +6559,14 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os419 : rs419.all (fs419 10) = true := by decide +kernel
 lemma s419 : SubRefuteFrom 59992968695 INP_ALL 10 := prove_submatAS cs419 (bc s418 (bc s271 (bc s281 ball_nil))) os419
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s437 : SubRefuteFrom 6124992 INP_ALL 6 :=
   transportA [(28,29),(27,28),(26,27),(24,27),(23,26),(22,25),(21,24),(20,23),(19,21),(18,19),(17,19),(16,18),(15,18),(14,18),(13,18),(12,13),(11,14),(10,20),(9,13),(8,14),(7,20),(6,19),(5,7),(4,13),(3,19),(2,13),(1,19)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s438 : SubRefuteFrom 14380416 INP_ALL 6 :=
   transportA [(28,29),(27,28),(24,27),(23,26),(22,25),(21,24),(20,21),(19,23),(18,23),(16,19),(15,23),(14,17),(13,23),(12,19),(11,14),(10,20),(9,13),(8,14),(7,20),(6,19),(5,7),(4,13),(3,19),(2,13),(1,19)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s421 : SubRefuteFrom 95703 INP_ALL 5 :=
   transportA [(32,33),(31,33),(29,32),(28,31),(27,28),(25,30),(24,29),(23,29),(22,28),(21,26),(20,22),(19,27),(18,22),(17,26),(16,25),(15,24),(14,23),(13,22),(12,21),(11,20),(10,19),(9,11),(8,12),(7,18),(6,12),(5,17),(4,15),(3,11),(2,9),(1,5),(0,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
 lemma s397_a506 : SubRefuteFrom 7635468736 (inpA 506) 4 :=
   subRefuteFrom_mono (by decide +kernel) s397
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s422 : SubRefuteFrom 212211 INP_ALL 4 :=
   transportA [(31,32),(29,32),(28,31),(27,30),(26,27),(25,26),(24,26),(23,29),(22,28),(21,27),(20,21),(19,22),(18,22),(17,26),(16,25),(15,24),(14,23),(13,22),(12,21),(11,20),(10,19),(9,18),(8,12),(7,8),(6,12),(5,15),(4,14),(3,9),(2,8),(1,3),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s397_a506
 abbrev Ls423 : List (ℕ × ℕ) := [(95703,6),(224694,6),(212211,5)]
@@ -7046,12 +6582,8 @@ lemma os423 : rs423.all (fs423 6) = true := by decide +kernel
 lemma s423 : SubRefuteFrom 228855 INP_ALL 6 := prove_submatAS cs423 (bc s421 (bc s351 (bc s422 ball_nil))) os423
 lemma s423_a3527 : SubRefuteFrom 228855 (inpA 3527) 6 :=
   subRefuteFrom_mono (by decide +kernel) s423
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s441 : SubRefuteFrom 937390080 INP_ALL 6 :=
   transportA [(28,29),(27,28),(26,29),(25,29),(24,26),(23,26),(22,28),(21,24),(20,22),(18,20),(17,28),(16,25),(15,18),(14,24),(13,29),(12,26),(11,16),(10,13),(9,23),(8,12),(7,17),(6,14),(5,22),(4,19),(3,20),(2,18),(1,23),(0,20)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s423_a3527
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s439 : SubRefuteFrom 664694784 INP_ALL 5 :=
   transportA [(31,33),(29,32),(28,31),(27,30),(26,30),(25,30),(24,25),(23,28),(22,27),(21,22),(20,25),(19,22),(18,26),(17,21),(14,26),(13,14),(12,20),(11,26),(10,14),(9,20),(8,26),(7,14),(6,14)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
 abbrev Ls442 : List (ℕ × ℕ) := [(869219520,9),(6124992,7),(14380416,7),(903089472,7),(920128896,7),(937390080,7),(664694784,6)]
@@ -7067,26 +6599,16 @@ lemma os442 : rs442.all (fs442 9) = true := by decide +kernel
 lemma s442 : SubRefuteFrom 937393600 INP_ALL 9 := prove_submatAS cs442 (bc s307 (bc s437 (bc s438 (bc s269 (bc s412 (bc s441 (bc s439 ball_nil))))))) os442
 lemma s442_a3550 : SubRefuteFrom 937393600 (inpA 3550) 9 :=
   subRefuteFrom_mono (by decide +kernel) s442
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s424 : SubRefuteFrom 922975735 INP_ALL 9 :=
   transportA [(24,26),(21,23),(20,22),(18,22),(17,28),(16,25),(15,22),(14,26),(13,29),(12,24),(11,25),(10,29),(9,21),(8,24),(7,28),(6,26),(5,20),(4,19),(3,18),(2,15),(1,9),(0,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s442_a3550
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s426 : SubRefuteFrom 42530402343 INP_ALL 7 :=
   transportA [(34,35),(33,35),(32,35),(31,32),(30,31),(28,30),(27,35),(24,32),(23,24),(22,31),(21,30),(20,32),(19,24),(18,31),(17,26),(16,30),(15,32),(11,24),(10,31),(9,30),(8,12),(7,31),(5,25),(3,31),(2,13),(0,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218_a2967
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s428 : SubRefuteFrom 57797512565 INP_ALL 7 :=
   transportA [(33,35),(32,34),(31,32),(30,34),(28,30),(27,35),(26,30),(25,28),(24,30),(23,32),(22,34),(21,26),(20,30),(19,32),(18,34),(17,26),(16,30),(15,32),(14,34),(13,30),(11,24),(10,30),(9,30),(8,34),(7,34),(6,7),(5,28),(4,34),(3,34),(2,10),(1,4),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218_a2967
 lemma s398_a2554 : SubRefuteFrom 42540468672 (inpA 2554) 6 :=
   subRefuteFrom_mono (by decide +kernel) s398
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s430 : SubRefuteFrom 54761045235 INP_ALL 6 :=
   transportA [(34,35),(33,35),(32,35),(31,35),(30,31),(29,35),(28,29),(27,28),(26,30),(25,31),(24,25),(23,31),(22,27),(21,26),(19,21),(18,21),(17,25),(16,24),(15,23),(14,22),(13,21),(12,20),(11,30),(10,19),(9,18),(8,12),(7,8),(6,12),(5,15),(4,14),(3,9),(2,8),(1,3),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s398_a2554
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s431 : SubRefuteFrom 24696157632 INP_ALL 5 :=
   transportA [(33,34),(31,32),(30,31),(29,32),(28,32),(27,32),(25,26),(24,25),(23,25),(22,24),(21,31),(20,30),(19,23),(17,22),(16,21),(15,20),(14,19),(13,18),(12,17),(11,15),(10,11),(9,30),(8,12),(7,9),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s213_a890
 abbrev Ls432 : List (ℕ × ℕ) := [(58888252854,10),(922975735,10),(55616683200,8),(42530402343,8),(57797512565,8),(54761045235,7),(24696157632,6)]
@@ -7102,18 +6624,12 @@ lemma os432 : rs432.all (fs432 10) = true := by decide +kernel
 lemma s432 : SubRefuteFrom 59978776055 INP_ALL 10 := prove_submatAS cs432 (bc s360 (bc s424 (bc s314 (bc s426 (bc s428 (bc s430 (bc s431 ball_nil))))))) os432
 lemma s369_a1499 : SubRefuteFrom 528222175 (inpA 1499) 9 :=
   subRefuteFrom_mono (by decide +kernel) s369
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s435 : SubRefuteFrom 59070447040 (inpA 3967) 9 :=
   transportA [(33,35),(32,34),(31,34),(29,32),(28,35),(27,31),(26,34),(25,30),(24,32),(21,23),(19,23),(17,30),(16,35),(15,30),(14,34),(13,31),(12,32),(11,35),(9,11),(7,11),(5,30),(4,34),(3,31),(2,32),(1,35),(0,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s369_a1499
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s443 : SubRefuteFrom 57996438912 INP_ALL 7 :=
   transportA [(34,35),(33,34),(32,34),(31,35),(30,31),(29,32),(28,34),(27,35),(26,31),(25,34),(24,34),(23,32),(22,31),(21,31),(20,34),(19,32),(18,32),(17,20),(16,32),(15,32),(14,16),(13,14),(12,14),(11,22),(9,22),(8,16),(7,34),(6,10),(5,22),(4,16),(3,34),(2,10),(1,16),(0,16)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s191_a2909
 lemma s315_a3324 : SubRefuteFrom 55630049280 (inpA 3324) 7 :=
   subRefuteFrom_mono (by decide +kernel) s315
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s444 : SubRefuteFrom 42540625920 INP_ALL 7 :=
   transportA [(33,34),(32,33),(27,28),(26,27),(21,22),(20,21),(15,16),(14,15)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s315_a3324
 abbrev Ls445 : List (ℕ × ℕ) := [(55630052544,10),(937393600,10),(57996438912,8),(58902187392,8),(42540625920,8),(54526160000,7),(22554170688,7)]
@@ -7129,14 +6645,10 @@ lemma os445 : rs445.all (fs445 10) = true := by decide +kernel
 lemma s445 : SubRefuteFrom 59993193920 INP_ALL 10 := prove_submatAS cs445 (bc s321 (bc s442 (bc s443 (bc s415 (bc s444 (bc s26 (bc s288 ball_nil))))))) os445
 lemma s408_a3325 : SubRefuteFrom 55630049331 (inpA 3325) 9 :=
   subRefuteFrom_mono (by decide +kernel) s408
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s449 : SubRefuteFrom 42540625959 INP_ALL 9 :=
   transportA [(33,34),(32,33),(27,28),(26,27),(21,22),(20,21),(15,16),(14,15),(3,4),(2,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s408_a3325
 lemma s291_a2927 : SubRefuteFrom 48330365805 (inpA 2927) 8 :=
   subRefuteFrom_mono (by decide +kernel) s291
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s451 : SubRefuteFrom 41886317031 INP_ALL 8 :=
   transportA [(31,33),(19,21),(13,15),(7,9),(1,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s291_a2927
 abbrev Ls452 : List (ℕ × ℕ) := [(38177484800,6)]
@@ -7152,16 +6664,10 @@ lemma os452 : rs452.all (fs452 6) = true := by decide +kernel
 lemma s452 : SubRefuteFrom 38177487040 INP_ALL 6 := prove_submatAS cs452 (bc s320 ball_nil) os452
 lemma s452_a2302 : SubRefuteFrom 38177487040 (inpA 2302) 6 :=
   subRefuteFrom_mono (by decide +kernel) s452
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s454 : SubRefuteFrom 41449843072 INP_ALL 6 :=
   transportA [(30,32),(24,26),(23,35),(20,32),(19,31),(18,32),(12,14),(6,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s452_a2302
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s456 : SubRefuteFrom 7635497408 INP_ALL 6 :=
   transportA [(30,31),(29,32),(28,30),(27,31),(24,32),(23,24),(22,30),(21,31),(20,25),(18,30),(17,26),(16,20),(15,32),(13,32),(11,24),(10,18),(9,31),(8,12),(7,30),(5,25),(4,19),(3,7),(2,13),(1,31),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s423_a3527
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s459 : SubRefuteFrom 40359057728 INP_ALL 6 :=
   transportA [(34,35),(33,35),(32,35),(31,32),(30,35),(29,35),(28,30),(27,32),(25,29),(24,32),(23,24),(22,35),(21,30),(20,26),(19,23),(18,24),(17,26),(16,20),(15,29),(14,26),(13,32),(12,24),(11,12),(10,18),(9,35),(8,24),(7,30),(5,17),(4,23),(3,11),(2,29),(1,35),(0,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s423_a3527
 abbrev Ls460 : List (ℕ × ℕ) := [(42540625920,8),(38177487040,7),(41449843072,7),(7635497408,7),(40359057728,7)]
@@ -7197,8 +6703,6 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os462 : rs462.all (fs462 8) = true := by decide +kernel
 lemma s462 : SubRefuteFrom 42530404839 INP_ALL 8 := prove_submatAS cs462 (bc s426 (bc s167 (bc s461 ball_nil))) os462
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s463 : SubRefuteFrom 38177343715 INP_ALL 6 :=
   transportA [(16,17),(15,16),(14,15),(12,13),(10,14),(9,13),(8,12),(5,10),(4,9),(3,8),(2,4),(1,3),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s452_a2302
 abbrev Ls464 : List (ℕ × ℕ) := [(42540625959,10),(41886317031,9),(42540628416,9),(42530404839,9),(38177343715,7),(7635497408,7),(647498150,7),(39738149221,7),(630458725,7)]
@@ -7245,8 +6749,6 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma os467 : rs467.all (fs467 9) = true := by decide +kernel
 lemma s467 : SubRefuteFrom 869219571 INP_ALL 9 := prove_submatAS cs467 (bc s334 (bc s307 ball_nil)) os467
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma s469 : SubRefuteFrom 22906406208 INP_ALL 6 :=
   transportA [(33,34),(32,34),(31,32),(29,34),(28,34),(27,32),(25,30),(24,30),(23,34),(22,24),(21,32),(20,26),(19,30),(18,28),(17,34),(16,24),(15,32),(14,26),(13,30),(12,28),(11,24),(10,30),(9,32),(8,26),(7,28),(6,34),(5,30),(4,32),(3,34),(2,32),(1,34)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s167_a2455
 abbrev Ls470 : List (ℕ × ℕ) := [(22554170688,7),(22906406208,7),(436315776,6),(20406076608,6),(26850100800,6)]
@@ -7346,7 +6848,10 @@ set_option maxHeartbeats 0 in
 lemma cFT_15 : checkNodeS 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 0x238e28a28a28a28a1 13 LFT_15 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jFT_15_0 : (rFT_15.take 2).all (fFT_15 13) = true := by decide +kernel
+lemma jFT_15_0 : (rFT_15.take 1).all (fFT_15 13) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma jFT_15_1 : ((rFT_15.drop 1).take 1).all (fFT_15 13) = true := by decide +kernel
 abbrev Hx1 : List St := ((rFT_15.drop 2).take 1)
 abbrev Cx1 : List St := (Hx1.flatMap (kidsL 68719476735 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 12))
 set_option maxRecDepth 100000 in
@@ -7364,7 +6869,7 @@ lemma hx1 : Cx1.all (fFT_15 12) = true :=
   all_first Cx1 (fFT_15 12) 3 jx1c_0 (all_next Cx1 (fFT_15 12) 3 1 jx1c_1 jx1c_2)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma gx1 : Hx1.all (fun s => !isGoalW 1465080801 s.ws) = true := by decide
+lemma gx1 : Hx1.all (fun s => !isGoalW 1465080801 s.ws) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma ex1 : Hx1.all (fFT_15 13) = true :=
@@ -7373,20 +6878,26 @@ abbrev Hx2 : List St := (rFT_15.drop 3)
 abbrev Cx2 : List St := (Hx2.flatMap (kidsL 68719476735 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 12))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx2c_0 : (Cx2.take 3).all (fFT_15 12) = true := by decide +kernel
+lemma jx2c_0 : (Cx2.take 2).all (fFT_15 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx2c_1 : ((Cx2.drop 3).take 11).all (fFT_15 12) = true := by decide +kernel
+lemma jx2c_1 : ((Cx2.drop 2).take 1).all (fFT_15 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx2c_2 : (Cx2.drop 14).all (fFT_15 12) = true := by decide +kernel
+lemma jx2c_2 : ((Cx2.drop 3).take 5).all (fFT_15 12) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma jx2c_3 : ((Cx2.drop 8).take 6).all (fFT_15 12) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma jx2c_4 : (Cx2.drop 14).all (fFT_15 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma hx2 : Cx2.all (fFT_15 12) = true :=
-  all_first Cx2 (fFT_15 12) 3 jx2c_0 (all_next Cx2 (fFT_15 12) 3 11 jx2c_1 jx2c_2)
+  all_first Cx2 (fFT_15 12) 2 jx2c_0 (all_next Cx2 (fFT_15 12) 2 1 jx2c_1 (all_next Cx2 (fFT_15 12) 3 5 jx2c_2 (all_next Cx2 (fFT_15 12) 8 6 jx2c_3 jx2c_4)))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma gx2 : Hx2.all (fun s => !isGoalW 1465080801 s.ws) = true := by decide
+lemma gx2 : Hx2.all (fun s => !isGoalW 1465080801 s.ws) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma ex2 : Hx2.all (fFT_15 13) = true :=
@@ -7394,7 +6905,7 @@ lemma ex2 : Hx2.all (fFT_15 13) = true :=
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma oFT_15 : rFT_15.all (fFT_15 13) = true :=
-  all_first rFT_15 (fFT_15 13) 2 jFT_15_0 (all_next rFT_15 (fFT_15 13) 2 1 ex1 ex2)
+  all_first rFT_15 (fFT_15 13) 1 jFT_15_0 (all_next rFT_15 (fFT_15 13) 1 1 jFT_15_1 (all_next rFT_15 (fFT_15 13) 2 1 ex1 ex2))
 lemma s361_a3583 : SubRefuteFrom 67612438462 (inpA 3583) 10 :=
   subRefuteFrom_mono (by decide +kernel) s361
 lemma s346_a3583 : SubRefuteFrom 64356093691 (inpA 3583) 10 :=
@@ -7423,10 +6934,10 @@ set_option maxHeartbeats 0 in
 lemma jx3c_0 : (Cx3.take 1).all (fFT_17 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx3c_1 : ((Cx3.drop 1).take 4).all (fFT_17 12) = true := by decide +kernel
+lemma jx3c_1 : ((Cx3.drop 1).take 1).all (fFT_17 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx3c_2 : ((Cx3.drop 5).take 2).all (fFT_17 12) = true := by decide +kernel
+lemma jx3c_2 : ((Cx3.drop 2).take 5).all (fFT_17 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma jx3c_3 : ((Cx3.drop 7).take 1).all (fFT_17 12) = true := by decide +kernel
@@ -7436,10 +6947,10 @@ lemma jx3c_4 : (Cx3.drop 8).all (fFT_17 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma hx3 : Cx3.all (fFT_17 12) = true :=
-  all_first Cx3 (fFT_17 12) 1 jx3c_0 (all_next Cx3 (fFT_17 12) 1 4 jx3c_1 (all_next Cx3 (fFT_17 12) 5 2 jx3c_2 (all_next Cx3 (fFT_17 12) 7 1 jx3c_3 jx3c_4)))
+  all_first Cx3 (fFT_17 12) 1 jx3c_0 (all_next Cx3 (fFT_17 12) 1 1 jx3c_1 (all_next Cx3 (fFT_17 12) 2 5 jx3c_2 (all_next Cx3 (fFT_17 12) 7 1 jx3c_3 jx3c_4)))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma gx3 : Hx3.all (fun s => !isGoalW 1465080801 s.ws) = true := by decide
+lemma gx3 : Hx3.all (fun s => !isGoalW 1465080801 s.ws) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma ex3 : Hx3.all (fFT_17 13) = true :=
@@ -7467,93 +6978,296 @@ lemma s402_a3967 : SubRefuteFrom 937393655 (inpA 3967) 10 :=
 lemma s401_a3967 : SubRefuteFrom 1005567739 (inpA 3967) 10 :=
   subRefuteFrom_mono (by decide +kernel) s401
 lemma FT_17 : RootFree 68719476735 (inpA 3967) 13 [8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] := prove_rootFreeS cFT_17 (bc s377 (bc s384 (bc s400 (bc s401_a3967 (bc s402_a3967 (bc s409 (bc s410 (bc s331_a3967 (bc s419_a3967 (bc s432_a3967 (bc s361_a3967 (bc s435 ball_nil)))))))))))) oFT_17
+theorem sublist_eq_of_map_sub {l inpw : List W}
+    (hsub : l.Sublist inpw) (hnd : (inpw.map W.tt).Nodup)
+    (hcov : ∀ x ∈ inpw, x.tt ∈ l.map W.tt) : l = inpw := by
+  have hle : inpw.length ≤ l.length := by
+    have hcard : (inpw.map W.tt).toFinset.card ≤ (l.map W.tt).toFinset.card :=
+      Finset.card_le_card (fun y hy => List.mem_toFinset.mpr (by
+        obtain ⟨x, hx, rfl⟩ := List.mem_map.mp (List.mem_toFinset.mp hy)
+        exact hcov x hx))
+    rw [List.toFinset_card_of_nodup hnd, List.length_map] at hcard
+    exact hcard.trans ((List.toFinset_card_le _).trans (by simp))
+  exact List.Sublist.eq_of_length hsub (Nat.le_antisymm hsub.length_le hle)
+
+theorem prove_rootFreeExactReq {M target ngoal m60 guard binit K : ℕ} {lanes : List (ℕ × ℕ)} {A req : List ℕ}
+    (hchk : checkNodeS M target ngoal m60 guard binit K lanes = true)
+    (hL : ∀ p ∈ lanes, SubRefuteFrom p.1 A (p.2 - 1))
+    (hAreq : A.all (fun a => req.contains a) = true)
+    (hOne : (let inpw := mkInpwA M target lanes A
+             if okRoot m60 guard binit K inpw then
+               !noptF M target ngoal m60 guard K 0 (Nat.sub binit (sumC inpw)) inpw
+             else true) = true) :
+    RootFree M A K req := by
+  have hchkA := checkNodeA_mk (A := A) hchk
+  apply prove_rootFree hchkA hL
+  rw [List.all_eq_true]
+  intro s hs
+  obtain ⟨l, hl, rfl⟩ := List.mem_map.mp hs
+  rw [List.mem_filter, List.mem_sublists, Bool.and_eq_true] at hl
+  obtain ⟨hsub, hreq, hok⟩ := hl
+  have hnd : ((mkInpwA M target lanes A).map W.tt).Nodup := by
+    unfold checkNodeA at hchkA
+    simp only [Bool.and_eq_true, decide_eq_true_eq] at hchkA
+    exact hchkA.1.1.1.2
+  have hsubA : ∀ w ∈ mkInpwA M target lanes A, w.tt ∈ A.map (fun x => Nat.land x M) := by
+    unfold checkNodeA at hchkA
+    simp only [Bool.and_eq_true, List.all_eq_true, List.contains_iff_mem] at hchkA
+    exact hchkA.2
+  have hreq' : ∀ r ∈ req, Nat.land r M ∈ l.map W.tt := by
+    simp only [reqIn, List.all_eq_true, List.contains_iff_mem] at hreq
+    exact hreq
+  have hcov : ∀ w ∈ mkInpwA M target lanes A, w.tt ∈ l.map W.tt := fun w hw => by
+    obtain ⟨r, hr, heq⟩ := List.mem_map.mp (hsubA w hw)
+    have hr' : r ∈ req := List.contains_iff_mem.mp (List.all_eq_true.mp hAreq r hr)
+    exact heq ▸ hreq' r hr'
+  have hleq : l = mkInpwA M target lanes A := sublist_eq_of_map_sub hsub hnd hcov
+  subst hleq
+  simpa [hok] using hOne
+
+theorem noptF_step1 (cell target ngoal m60 guard k : ℕ) (st0 : St)
+    (h1 : !isGoalW target st0.ws = true)
+    (h2 : (kidsL cell m60 guard (k + 2) st0).all
+      (fun s => !noptF cell target ngoal m60 guard (k + 2) s.ls s.pz s.ws) = true) :
+    !noptF cell target ngoal m60 guard (k + 3) st0.ls st0.pz st0.ws = true := by
+  have h := expand_refute cell target ngoal m60 guard k [st0] (by simpa using h1) (by simpa using h2)
+  simpa using h
+
+theorem prove_rootFreeExactStep1Req {M target ngoal m60 guard binit k : ℕ} {lanes : List (ℕ × ℕ)} {A req : List ℕ}
+    (hchk : checkNodeS M target ngoal m60 guard binit (k + 3) lanes = true)
+    (hL : ∀ p ∈ lanes, SubRefuteFrom p.1 A (p.2 - 1))
+    (hAreq : A.all (fun a => req.contains a) = true)
+    (h1 : !isGoalW target (mkInpwA M target lanes A) = true)
+    (h2 : (kidsL M m60 guard (k + 2) ⟨0, Nat.sub binit (sumC (mkInpwA M target lanes A)), mkInpwA M target lanes A⟩).all
+      (fun s => !noptF M target ngoal m60 guard (k + 2) s.ls s.pz s.ws) = true) :
+    RootFree M A (k + 3) req := by
+  apply prove_rootFreeExactReq hchk hL hAreq
+  dsimp only
+  split_ifs
+  · exact noptF_step1 M target ngoal m60 guard k _ h1 h2
+  · rfl
+    
 abbrev LFT_18 : List (ℕ × ℕ) := [(64356335296,11),(59978776055,11),(59993193920,11),(67612438462,11),(42540628455,11),(1056444350,10),(57811406197,10),(869219571,10),(1040445374,10),(56922430837,10),(971480697,10),(55629843699,10),(42540625959,10),(33814345664,10)]
-abbrev IFT_18 : List W := mkInpwA 68719476735 1465080801 LFT_18 INP_ALL
 abbrev fFT_18 (k : ℕ) (s : St) : Bool := !noptF 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 k s.ls s.pz s.ws
-abbrev rFT_18 : List St := (IFT_18.sublists.filter (fun l => reqIn 68719476735 [2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] l && okRoot 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 0x8e38e38e38e38e28a28a2 13 l)).map (fun l => ⟨0, Nat.sub 0x8e38e38e38e38e28a28a2 (sumC l), l⟩)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma cFT_18 : checkNodeS 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 0x8e38e38e38e38e28a28a2 13 LFT_18 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jFT_18_0 : (rFT_18.take 1).all (fFT_18 13) = true := by decide +kernel
-abbrev Hx4 : List St := ((rFT_18.drop 1).take 1)
-abbrev Cx4 : List St := (Hx4.flatMap (kidsL 68719476735 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 12))
+lemma cFT_18_0 : checkNodeS 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0 0 13 [] = true := by decide +kernel
+abbrev IFT_18_m4057 : List W := mkInpwA 68719476735 1465080801 [] (inpA 4057)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx4c_0 : (Cx4.take 5).all (fFT_18 12) = true := by decide +kernel
+lemma oFT_18_m4057 : (let inpw := IFT_18_m4057; if okRoot 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0 0 13 inpw then !noptF 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0 13 0 (Nat.sub 0 (sumC inpw)) inpw else true) = true := by decide +kernel
+lemma FT_18_s4057 : RootFree 68719476735 (inpA 4057) 13 [2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] := prove_rootFreeExactReq cFT_18_0 ball_nil (by decide +kernel) oFT_18_m4057
+abbrev IFT_18_m4089 : List W := mkInpwA 68719476735 1465080801 [] (inpA 4089)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx4c_1 : ((Cx4.drop 5).take 4).all (fFT_18 12) = true := by decide +kernel
+lemma oFT_18_m4089 : (let inpw := IFT_18_m4089; if okRoot 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0 0 13 inpw then !noptF 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0 13 0 (Nat.sub 0 (sumC inpw)) inpw else true) = true := by decide +kernel
+lemma FT_18_s4089_r10 : RootFree 68719476735 (inpA 4089) 13 [67645734912,2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] := prove_rootFreeExactReq cFT_18_0 ball_nil (by decide +kernel) oFT_18_m4089
+lemma FT_18_s4089 : RootFree 68719476735 (inpA 4089) 13 [2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] :=
+  rootFree_split 67645734912 (by decide +kernel) FT_18_s4057 FT_18_s4089_r10
+abbrev IFT_18_m4061 : List W := mkInpwA 68719476735 1465080801 [] (inpA 4061)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx4c_2 : ((Cx4.drop 9).take 5).all (fFT_18 12) = true := by decide +kernel
+lemma oFT_18_m4061 : (let inpw := IFT_18_m4061; if okRoot 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0 0 13 inpw then !noptF 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0 13 0 (Nat.sub 0 (sumC inpw)) inpw else true) = true := by decide +kernel
+lemma FT_18_s4061 : RootFree 68719476735 (inpA 4061) 13 [258048,2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] := prove_rootFreeExactReq cFT_18_0 ball_nil (by decide +kernel) oFT_18_m4061
+abbrev IFT_18_m4093 : List W := mkInpwA 68719476735 1465080801 LFT_18 (inpA 4093)
+lemma s470_a4093 : SubRefuteFrom 33814345664 (inpA 4093) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s470
+lemma s449_a4093 : SubRefuteFrom 42540625959 (inpA 4093) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s449
+lemma s340_a4093 : SubRefuteFrom 55629843699 (inpA 4093) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s340
+lemma s265_a4093 : SubRefuteFrom 971480697 (inpA 4093) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s265
+lemma s289_a4093 : SubRefuteFrom 56922430837 (inpA 4093) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s289
+lemma s356_a4093 : SubRefuteFrom 1040445374 (inpA 4093) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s356
+lemma s467_a4093 : SubRefuteFrom 869219571 (inpA 4093) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s467
+lemma s466_a4093 : SubRefuteFrom 57811406197 (inpA 4093) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s466
+lemma s465_a4093 : SubRefuteFrom 1056444350 (inpA 4093) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s465
+lemma s464_a4093 : SubRefuteFrom 42540628455 (inpA 4093) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s464
+lemma s361_a4093 : SubRefuteFrom 67612438462 (inpA 4093) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s361
+lemma s445_a4093 : SubRefuteFrom 59993193920 (inpA 4093) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s445
+lemma s432_a4093 : SubRefuteFrom 59978776055 (inpA 4093) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s432
+lemma s331_a4093 : SubRefuteFrom 64356335296 (inpA 4093) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s331
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx4c_3 : (Cx4.drop 14).all (fFT_18 12) = true := by decide +kernel
+lemma oFT_18_m4093 : (let inpw := IFT_18_m4093; if okRoot 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 0x8e38e38e38e38e28a28a2 13 inpw then !noptF 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 13 0 (Nat.sub 0x8e38e38e38e38e28a28a2 (sumC inpw)) inpw else true) = true := by decide +kernel
+lemma FT_18_s4093_r11 : RootFree 68719476735 (inpA 4093) 13 [67645734912,258048,2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] := prove_rootFreeExactReq cFT_18 (bc s331_a4093 (bc s432_a4093 (bc s445_a4093 (bc s361_a4093 (bc s464_a4093 (bc s465_a4093 (bc s466_a4093 (bc s467_a4093 (bc s356_a4093 (bc s289_a4093 (bc s265_a4093 (bc s340_a4093 (bc s449_a4093 (bc s470_a4093 ball_nil)))))))))))))) (by decide +kernel) oFT_18_m4093
+lemma FT_18_s4093_r10 : RootFree 68719476735 (inpA 4093) 13 [258048,2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] :=
+  rootFree_split 67645734912 (by decide +kernel) FT_18_s4061 FT_18_s4093_r11
+lemma FT_18_s4093 : RootFree 68719476735 (inpA 4093) 13 [2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] :=
+  rootFree_split 258048 (by decide +kernel) FT_18_s4089 FT_18_s4093_r10
+abbrev IFT_18_m4059 : List W := mkInpwA 68719476735 1465080801 [] (inpA 4059)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma hx4 : Cx4.all (fFT_18 12) = true :=
-  all_first Cx4 (fFT_18 12) 5 jx4c_0 (all_next Cx4 (fFT_18 12) 5 4 jx4c_1 (all_next Cx4 (fFT_18 12) 9 5 jx4c_2 jx4c_3))
+lemma oFT_18_m4059 : (let inpw := IFT_18_m4059; if okRoot 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0 0 13 inpw then !noptF 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0 13 0 (Nat.sub 0 (sumC inpw)) inpw else true) = true := by decide +kernel
+lemma FT_18_s4059 : RootFree 68719476735 (inpA 4059) 13 [4032,2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] := prove_rootFreeExactReq cFT_18_0 ball_nil (by decide +kernel) oFT_18_m4059
+abbrev IFT_18_m4091 : List W := mkInpwA 68719476735 1465080801 LFT_18 (inpA 4091)
+lemma s470_a4091 : SubRefuteFrom 33814345664 (inpA 4091) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s470
+lemma s449_a4091 : SubRefuteFrom 42540625959 (inpA 4091) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s449
+lemma s340_a4091 : SubRefuteFrom 55629843699 (inpA 4091) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s340
+lemma s265_a4091 : SubRefuteFrom 971480697 (inpA 4091) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s265
+lemma s289_a4091 : SubRefuteFrom 56922430837 (inpA 4091) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s289
+lemma s356_a4091 : SubRefuteFrom 1040445374 (inpA 4091) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s356
+lemma s467_a4091 : SubRefuteFrom 869219571 (inpA 4091) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s467
+lemma s466_a4091 : SubRefuteFrom 57811406197 (inpA 4091) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s466
+lemma s465_a4091 : SubRefuteFrom 1056444350 (inpA 4091) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s465
+lemma s464_a4091 : SubRefuteFrom 42540628455 (inpA 4091) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s464
+lemma s361_a4091 : SubRefuteFrom 67612438462 (inpA 4091) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s361
+lemma s445_a4091 : SubRefuteFrom 59993193920 (inpA 4091) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s445
+lemma s432_a4091 : SubRefuteFrom 59978776055 (inpA 4091) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s432
+lemma s331_a4091 : SubRefuteFrom 64356335296 (inpA 4091) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s331
+abbrev KFT_18_m4091 : List St := kidsL 68719476735 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 12 ⟨0, Nat.sub 0x8e38e38e38e38e28a28a2 (sumC IFT_18_m4091), IFT_18_m4091⟩
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma gx4 : Hx4.all (fun s => !isGoalW 1465080801 s.ws) = true := by decide
+lemma jFT_18_m4091_0 : (KFT_18_m4091.take 5).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma ex4 : Hx4.all (fFT_18 13) = true :=
-  expand_refute 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 10 Hx4 gx4 hx4
-abbrev Hx5 : List St := ((rFT_18.drop 2).take 1)
-abbrev Cx5 : List St := (Hx5.flatMap (kidsL 68719476735 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 12))
+lemma jFT_18_m4091_1 : ((KFT_18_m4091.drop 5).take 1).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx5c_0 : (Cx5.take 6).all (fFT_18 12) = true := by decide +kernel
+lemma jFT_18_m4091_2 : ((KFT_18_m4091.drop 6).take 4).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx5c_1 : ((Cx5.drop 6).take 4).all (fFT_18 12) = true := by decide +kernel
+lemma jFT_18_m4091_3 : ((KFT_18_m4091.drop 10).take 3).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx5c_2 : ((Cx5.drop 10).take 4).all (fFT_18 12) = true := by decide +kernel
+lemma jFT_18_m4091_4 : ((KFT_18_m4091.drop 13).take 3).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx5c_3 : (Cx5.drop 14).all (fFT_18 12) = true := by decide +kernel
+lemma jFT_18_m4091_5 : (KFT_18_m4091.drop 16).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma hx5 : Cx5.all (fFT_18 12) = true :=
-  all_first Cx5 (fFT_18 12) 6 jx5c_0 (all_next Cx5 (fFT_18 12) 6 4 jx5c_1 (all_next Cx5 (fFT_18 12) 10 4 jx5c_2 jx5c_3))
+lemma oFT_18_m4091 : KFT_18_m4091.all (fFT_18 12) = true :=
+  all_first KFT_18_m4091 (fFT_18 12) 5 jFT_18_m4091_0 (all_next KFT_18_m4091 (fFT_18 12) 5 1 jFT_18_m4091_1 (all_next KFT_18_m4091 (fFT_18 12) 6 4 jFT_18_m4091_2 (all_next KFT_18_m4091 (fFT_18 12) 10 3 jFT_18_m4091_3 (all_next KFT_18_m4091 (fFT_18 12) 13 3 jFT_18_m4091_4 jFT_18_m4091_5))))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma gx5 : Hx5.all (fun s => !isGoalW 1465080801 s.ws) = true := by decide
+lemma gFT_18_m4091 : !isGoalW 1465080801 IFT_18_m4091 = true := by decide +kernel
+lemma FT_18_s4091_r11 : RootFree 68719476735 (inpA 4091) 13 [67645734912,4032,2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] := prove_rootFreeExactStep1Req (k := 10) cFT_18 (bc s331_a4091 (bc s432_a4091 (bc s445_a4091 (bc s361_a4091 (bc s464_a4091 (bc s465_a4091 (bc s466_a4091 (bc s467_a4091 (bc s356_a4091 (bc s289_a4091 (bc s265_a4091 (bc s340_a4091 (bc s449_a4091 (bc s470_a4091 ball_nil)))))))))))))) (by decide +kernel) gFT_18_m4091 oFT_18_m4091
+lemma FT_18_s4091 : RootFree 68719476735 (inpA 4091) 13 [4032,2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] :=
+  rootFree_split 67645734912 (by decide +kernel) FT_18_s4059 FT_18_s4091_r11
+abbrev IFT_18_m4063 : List W := mkInpwA 68719476735 1465080801 LFT_18 (inpA 4063)
+lemma s470_a4063 : SubRefuteFrom 33814345664 (inpA 4063) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s470
+lemma s449_a4063 : SubRefuteFrom 42540625959 (inpA 4063) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s449
+lemma s340_a4063 : SubRefuteFrom 55629843699 (inpA 4063) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s340
+lemma s265_a4063 : SubRefuteFrom 971480697 (inpA 4063) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s265
+lemma s289_a4063 : SubRefuteFrom 56922430837 (inpA 4063) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s289
+lemma s356_a4063 : SubRefuteFrom 1040445374 (inpA 4063) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s356
+lemma s467_a4063 : SubRefuteFrom 869219571 (inpA 4063) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s467
+lemma s466_a4063 : SubRefuteFrom 57811406197 (inpA 4063) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s466
+lemma s465_a4063 : SubRefuteFrom 1056444350 (inpA 4063) 9 :=
+  subRefuteFrom_mono (by decide +kernel) s465
+lemma s464_a4063 : SubRefuteFrom 42540628455 (inpA 4063) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s464
+lemma s361_a4063 : SubRefuteFrom 67612438462 (inpA 4063) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s361
+lemma s445_a4063 : SubRefuteFrom 59993193920 (inpA 4063) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s445
+lemma s432_a4063 : SubRefuteFrom 59978776055 (inpA 4063) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s432
+lemma s331_a4063 : SubRefuteFrom 64356335296 (inpA 4063) 10 :=
+  subRefuteFrom_mono (by decide +kernel) s331
+abbrev KFT_18_m4063 : List St := kidsL 68719476735 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 12 ⟨0, Nat.sub 0x8e38e38e38e38e28a28a2 (sumC IFT_18_m4063), IFT_18_m4063⟩
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma ex5 : Hx5.all (fFT_18 13) = true :=
-  expand_refute 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 10 Hx5 gx5 hx5
-abbrev Hx6 : List St := (rFT_18.drop 3)
-abbrev Cx6 : List St := (Hx6.flatMap (kidsL 68719476735 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 12))
+lemma jFT_18_m4063_0 : (KFT_18_m4063.take 4).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx6c_0 : (Cx6.take 7).all (fFT_18 12) = true := by decide +kernel
+lemma jFT_18_m4063_1 : ((KFT_18_m4063.drop 4).take 2).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx6c_1 : ((Cx6.drop 7).take 17).all (fFT_18 12) = true := by decide +kernel
+lemma jFT_18_m4063_2 : ((KFT_18_m4063.drop 6).take 1).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma jx6c_2 : (Cx6.drop 24).all (fFT_18 12) = true := by decide +kernel
+lemma jFT_18_m4063_3 : ((KFT_18_m4063.drop 7).take 1).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma hx6 : Cx6.all (fFT_18 12) = true :=
-  all_first Cx6 (fFT_18 12) 7 jx6c_0 (all_next Cx6 (fFT_18 12) 7 17 jx6c_1 jx6c_2)
+lemma jFT_18_m4063_4 : ((KFT_18_m4063.drop 8).take 2).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma gx6 : Hx6.all (fun s => !isGoalW 1465080801 s.ws) = true := by decide
+lemma jFT_18_m4063_5 : ((KFT_18_m4063.drop 10).take 1).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma ex6 : Hx6.all (fFT_18 13) = true :=
-  expand_refute 68719476735 1465080801 67254395934 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 10 Hx6 gx6 hx6
+lemma jFT_18_m4063_6 : ((KFT_18_m4063.drop 11).take 3).all (fFT_18 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma oFT_18 : rFT_18.all (fFT_18 13) = true :=
-  all_first rFT_18 (fFT_18 13) 1 jFT_18_0 (all_next rFT_18 (fFT_18 13) 1 1 ex4 (all_next rFT_18 (fFT_18 13) 2 1 ex5 ex6))
-lemma FT_18 : RootFree 68719476735 INP_ALL 13 [2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] := prove_rootFreeS cFT_18 (bc s331 (bc s432 (bc s445 (bc s361 (bc s464 (bc s465 (bc s466 (bc s467 (bc s356 (bc s289 (bc s265 (bc s340 (bc s449 (bc s470 ball_nil)))))))))))))) oFT_18
+lemma jFT_18_m4063_7 : ((KFT_18_m4063.drop 14).take 1).all (fFT_18 12) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma jFT_18_m4063_8 : (KFT_18_m4063.drop 15).all (fFT_18 12) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma oFT_18_m4063 : KFT_18_m4063.all (fFT_18 12) = true :=
+  all_first KFT_18_m4063 (fFT_18 12) 4 jFT_18_m4063_0 (all_next KFT_18_m4063 (fFT_18 12) 4 2 jFT_18_m4063_1 (all_next KFT_18_m4063 (fFT_18 12) 6 1 jFT_18_m4063_2 (all_next KFT_18_m4063 (fFT_18 12) 7 1 jFT_18_m4063_3 (all_next KFT_18_m4063 (fFT_18 12) 8 2 jFT_18_m4063_4 (all_next KFT_18_m4063 (fFT_18 12) 10 1 jFT_18_m4063_5 (all_next KFT_18_m4063 (fFT_18 12) 11 3 jFT_18_m4063_6 (all_next KFT_18_m4063 (fFT_18 12) 14 1 jFT_18_m4063_7 jFT_18_m4063_8)))))))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma gFT_18_m4063 : !isGoalW 1465080801 IFT_18_m4063 = true := by decide +kernel
+lemma FT_18_s4063 : RootFree 68719476735 (inpA 4063) 13 [258048,4032,2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] := prove_rootFreeExactStep1Req (k := 10) cFT_18 (bc s331_a4063 (bc s432_a4063 (bc s445_a4063 (bc s361_a4063 (bc s464_a4063 (bc s465_a4063 (bc s466_a4063 (bc s467_a4063 (bc s356_a4063 (bc s289_a4063 (bc s265_a4063 (bc s340_a4063 (bc s449_a4063 (bc s470_a4063 ball_nil)))))))))))))) (by decide +kernel) gFT_18_m4063 oFT_18_m4063
+abbrev IFT_18_m4095 : List W := mkInpwA 68719476735 1465080801 LFT_18 INP_ALL
+abbrev KFT_18_m4095 : List St := kidsL 68719476735 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820820820820 12 ⟨0, Nat.sub 0x8e38e38e38e38e28a28a2 (sumC IFT_18_m4095), IFT_18_m4095⟩
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma jFT_18_m4095_0 : (KFT_18_m4095.take 3).all (fFT_18 12) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma jFT_18_m4095_1 : ((KFT_18_m4095.drop 3).take 5).all (fFT_18 12) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma jFT_18_m4095_2 : ((KFT_18_m4095.drop 8).take 13).all (fFT_18 12) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma jFT_18_m4095_3 : ((KFT_18_m4095.drop 21).take 9).all (fFT_18 12) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma jFT_18_m4095_4 : (KFT_18_m4095.drop 30).all (fFT_18 12) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma oFT_18_m4095 : KFT_18_m4095.all (fFT_18 12) = true :=
+  all_first KFT_18_m4095 (fFT_18 12) 3 jFT_18_m4095_0 (all_next KFT_18_m4095 (fFT_18 12) 3 5 jFT_18_m4095_1 (all_next KFT_18_m4095 (fFT_18 12) 8 13 jFT_18_m4095_2 (all_next KFT_18_m4095 (fFT_18 12) 21 9 jFT_18_m4095_3 jFT_18_m4095_4)))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma gFT_18_m4095 : !isGoalW 1465080801 IFT_18_m4095 = true := by decide +kernel
+lemma FT_18_s4095_r12 : RootFree 68719476735 INP_ALL 13 [67645734912,258048,4032,2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] := prove_rootFreeExactStep1Req (k := 10) cFT_18 (bc s331 (bc s432 (bc s445 (bc s361 (bc s464 (bc s465 (bc s466 (bc s467 (bc s356 (bc s289 (bc s265 (bc s340 (bc s449 (bc s470 ball_nil)))))))))))))) (by decide +kernel) gFT_18_m4095 oFT_18_m4095
+lemma FT_18_s4095_r11 : RootFree 68719476735 INP_ALL 13 [258048,4032,2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] :=
+  rootFree_split 67645734912 (by decide +kernel) FT_18_s4063 FT_18_s4095_r12
+lemma FT_18_s4095_r10 : RootFree 68719476735 INP_ALL 13 [4032,2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] :=
+  rootFree_split 258048 (by decide +kernel) FT_18_s4091 FT_18_s4095_r11
+lemma FT_18 : RootFree 68719476735 INP_ALL 13 [2181570690,8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] :=
+  rootFree_split 4032 (by decide +kernel) FT_18_s4093 FT_18_s4095_r10
 lemma tT_16 : RootFree 68719476735 INP_ALL 13 [8726282760,4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] :=
   rootFree_split 2181570690 (by decide +kernel) FT_17 FT_18
 lemma tT_14 : RootFree 68719476735 INP_ALL 13 [4363141380,1056964608,63,17452565520,1090785345,34905131040,16515072] :=
